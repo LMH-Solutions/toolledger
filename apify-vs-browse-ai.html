@@ -1,0 +1,78 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Apify vs Browse AI (2026): code-optional platform or no-code robots? Pricing and legal limits compared | ToolLedger</title><meta name="description" content="Research-based comparison of Apify and Browse AI for web scraping and data extraction: free plans, monthly and annual prices, how each bills (compute units and Actor events vs credits), plus robots.txt, terms and GDPR basics. Prices read live December 4, 2026."><link rel="canonical" href="https://lmh-solutions.github.io/toolledger/apify-vs-browse-ai.html"><link rel="stylesheet" href="style.css"></head><body>
+<header><a href="index.html" style="font-weight:700;font-size:20px;text-decoration:none">ToolLedger</a> <span class="meta">research-based software comparisons</span><br>
+<nav><a href="index.html">Home</a><a href="about.html">About</a><a href="affiliate-disclosure.html">Affiliate disclosure</a><a href="privacy.html">Privacy</a></nav></header>
+<main><aside class="disc"><strong>Disclosure:</strong> This page contains affiliate links. If you buy through them, we earn a commission at no extra cost to you. This never changes what we write. This article is <strong>research-based</strong>: it is compiled from official pricing pages, docs and program terms (linked below). We have <strong>not</strong> tested these products hands-on unless explicitly stated. <a href="affiliate-disclosure.html">Full disclosure</a>.</aside><h1>Apify vs Browse AI (2026): code-optional platform or no-code robots? Pricing and legal limits compared</h1>
+<p class="meta">Research-based comparison. Apify prices come from <a href="https://apify.com/pricing">apify.com/pricing</a> and Browse AI prices from <a href="https://www.browse.ai/pricing">browse.ai/pricing</a>, both read on December 4, 2026 (morning, America/New_York). Not hands-on tested: we did not run either product, and we make no independent claims about data quality, speed, success rates or ease of use. We do not invent ratings or testimonials. Prices are in USD and can change; confirm on each vendor's site.</p>
+
+<p>Both products let you collect structured data from websites without building your own scraping infrastructure, but they work differently. <strong>Browse AI</strong> describes itself as an "AI web scraper" that scrapes data from any website with no code, built around "robots" you train on a page, with 250+ prebuilt robots listed on its pricing page. <strong>Apify</strong> is a platform for running "Actors", programs that run in Apify's cloud. You can run ready-made Actors from the Apify Store (146,923 Actors were listed on the pricing page when we checked) or write your own in JavaScript or Python. Which is the better fit depends on whether you want one monitored page turned into a spreadsheet, or a flexible toolbox that also scrapes at larger scale.</p>
+<p><strong>Disclosure:</strong> the Apify links marked "affiliate link" on this page earn ToolLedger a commission if you become a paying customer. Browse AI links on this page go to the official Browse AI site with no affiliate code, and ToolLedger is not a Browse AI affiliate. Our research and wording do not change because of this.</p>
+
+<p><a class="cta" href="https://apify.com?fpr=mh5sz5" rel="sponsored nofollow">See Apify (affiliate link)</a> &nbsp; <a href="https://www.browse.ai/pricing">Browse AI pricing (official, not an affiliate link)</a></p>
+
+<h2>At a glance</h2>
+<table>
+<tr><th></th><th>Apify</th><th>Browse AI</th></tr>
+<tr><td>Style (per the vendors' own descriptions)</td><td>Cloud platform for Actors: run Store Actors, or build your own in code</td><td>"No code" robots that extract and monitor data from web pages</td></tr>
+<tr><td>Free plan</td><td>$0, with $5 of free usage that renews monthly; no credit card; no pay-as-you-go beyond it</td><td>$0 "free forever", 50 credits per month (up to 50 pages and/or 500 rows); no credit card; 2 domains</td></tr>
+<tr><td>Entry paid plan</td><td>Starter $19/month, includes $19 worth of usage, plus pay as you go</td><td>Personal $19/month shown, billed annually at $228 per year, with 12,000 credits per year; 10 domains</td></tr>
+<tr><td>Mid plan</td><td>Scale $199/month, $199 of usage, CU price $0.16</td><td>Professional $69/month shown, billed annually at $828 per year, with 60,000 credits per year; 50 domains</td></tr>
+<tr><td>Top self-serve / above</td><td>Business $999/month; Enterprise custom</td><td>Premium from $500/month billed annually (sales-led, managed service)</td></tr>
+<tr><td>How you are charged</td><td>Plan usage drawn down by compute units ($0.20 per CU on Free/Starter), proxies, storage, and per-event Actor prices set by developers</td><td>Credits: 1 page is 1 credit; 10 rows of data is 1 credit; premium sites cost 2 to 10 credits per run</td></tr>
+<tr><td>Unused allowance</td><td>Prepaid usage expires at the end of each billing cycle</td><td>Credits reset at the end of the billing cycle on monthly plans; annual plans get the full year of credits upfront</td></tr>
+<tr><td>API</td><td>Apify API, with clients for several languages (per the docs navigation)</td><td>REST API, webhooks and bulk runs on every plan, including free (per its FAQ)</td></tr>
+</table>
+<p class="meta">Browse AI's page offers a monthly/annual toggle ("Save 20%") and, in the text we read, showed the annual-billing prices above. Its FAQ says annual billing saves $120 a year on Personal and $216 a year on Professional "at the same volume", which implies roughly $29 and $87 a month on monthly billing. That is our arithmetic from its FAQ, not a price displayed on the page, so check the toggle yourself. Apify's page offers "Bill annually -10%"; its annual dollar amounts were not in the text we read.</p>
+
+<h2>Free plans</h2>
+<p><strong>Apify Free</strong> gives $5 of usage each month, full Apify Store access, and standard (undiscounted) Store prices. It cannot go past that: Apify's FAQ says free users are blocked until the next monthly cycle once they use it up. How far $5 goes depends entirely on which Actor you run, since Actors set their own prices.</p>
+<p><strong>Browse AI Free</strong> gives 50 credits a month. Using Browse AI's own conversion (1 credit per standard page, 1 credit per 10 rows of data), that is up to 50 pages and/or 500 rows a month, which Browse AI states on the same page. Its page says the free plan "stays free", is not a trial, and needs no card. It includes 2 domains and 3 team members.</p>
+
+<h2>How the billing models differ (and why a like-for-like price is hard)</h2>
+<p><strong>Browse AI</strong> charges in credits tied to the volume of data: pages scraped or monitored, plus rows. Its FAQ warns that opening each item on a list costs more than reading the list: 100 products on a listing page cost 10 credits, and opening each of those 100 product pages costs 100 more. Monitoring uses credits as well, since every check is a run. Browse AI says a page checked daily uses about 30 credits a month and hourly about 720. Sites with heavy anti-bot protection (it names Amazon, LinkedIn and eBay) cost 2 to 10 credits per page. Its credit table shows $0.019 per credit on Personal and $0.014 to $0.011 on Professional.</p>
+<p><strong>Apify</strong> has two layers. The first is the platform: compute units (1 GB of RAM for 1 hour is 1 CU, $0.20 on Free and Starter, $0.16 on Scale, $0.13 on Business), proxies, storage and data transfer. The second is per-Actor pricing: Actors in the Store use either pay-per-event (a fixed price per result or event) or pay-per-usage (you pay only the platform usage). Apify's own examples on its pricing page, on the Starter plan, are $2.30 for 1,000 results for an Instagram Scraper (pay per event) and $1 for 1,000 results plus platform usage for a Google Trends Scraper. Our full walkthrough is in <a href="apify-pricing-explained.html">Apify pricing explained (2026)</a>.</p>
+<p><strong>Arithmetic, not a measurement:</strong> if you took Browse AI's list-row conversion (10 rows is 1 credit) at the Personal $0.019 per-credit rate, 1,000 rows from list pages would be 100 credits, or about $1.90. Apify's $2.30 per 1,000 Instagram results is a different site and a different Actor, so the two figures must not be treated as comparable. Real cost depends on the target site, how many detail pages you open, and the proxies needed. Both vendors suggest you run a small test and read the usage figure first.</p>
+
+<h2>Where each looks stronger (based on published terms only)</h2>
+<ul>
+<li><strong>Browse AI</strong> looks like the simpler fit if your goal is to turn a specific page into a table, monitor it for changes and send it to Google Sheets, Airtable, Zapier, Make or Pabbly (its pricing page lists all of these on every plan), without writing code. It also publishes a 60-day refund guarantee on paid plans, and unlimited robots on every plan. Credit-based, annual-leaning pricing is easy to forecast if you know your page and row counts.</li>
+<li><strong>Apify</strong> looks like the broader choice if you want to pick from a large catalog of existing Actors, need to run big concurrent jobs (Free allows 5 concurrent runs, Starter 32), want control over memory and proxies, or want to build your own scrapers and run them on a schedule. The trade-off is a more complicated bill, because the price depends on the Actor you choose.</li>
+<li><strong>Free-plan reach:</strong> Browse AI's free plan allows 2 domains and 50 credits; Apify's gives $5 of usage across any Store Actor. Neither number tells you how much data you will get until you test it.</li>
+</ul>
+<p>We have no evidence about which one is more accurate or more reliable on any given site, and we are not going to guess. The vendors' own pages are the only sources used here. Browse AI also publishes a "Browse AI vs Apify" page; that is the vendor's own marketing and we did not use it.</p>
+
+<h2>Scraping legally and ethically</h2>
+<p>Neither tool decides whether a particular scrape is allowed. That is on you. A short, honest checklist (general information, not legal advice):</p>
+<ul>
+<li><strong>Read robots.txt.</strong> The Robots Exclusion Protocol (<a href="https://www.rfc-editor.org/rfc/rfc9309">RFC 9309</a>) lets sites say which paths automated crawlers should not request. Google's <a href="https://developers.google.com/search/docs/crawling-indexing/robots/intro">robots.txt introduction</a> explains how it works for search crawlers. It is a convention for crawler behavior, not a guarantee of what is legal, so treat it as the minimum.</li>
+<li><strong>Read the terms of service.</strong> Many sites forbid automated collection in their terms. Violating them can bring account bans or legal claims even when the data is public.</li>
+<li><strong>Do not scrape behind a login wall</strong> or around other access controls, and do not use someone else's credentials.</li>
+<li><strong>Be careful with personal data.</strong> Names, emails and phone numbers of individuals can fall under laws such as the EU's GDPR even when they are publicly visible. Collect only what you need, have a lawful reason, and respect deletion requests.</li>
+<li><strong>Respect copyright and database rights</strong> when you reuse what you collect, and keep your request rate polite so you do not degrade the site.</li>
+</ul>
+<p>Apify's explainer <a href="https://blog.apify.com/is-web-scraping-legal/">Is web scraping legal?</a> (dated February 10, 2026) makes the same split: scraping publicly available data is generally legal, but scraping personal data, intellectual property, or data behind logins calls for care, and a site's terms can matter too. When a project involves personal data or commercial reuse at scale, ask a lawyer.</p>
+
+<h2>Our pick, by situation</h2>
+<ul>
+<li>Pick <strong>Browse AI</strong> if you want a no-code way to extract and monitor a few specific sites, you can estimate pages and rows, and you like an annual credit allowance.</li>
+<li>Pick <strong>Apify</strong> if you want ready-made Actors for many different sources, may later code or customise your own scrapers, or expect bigger or more varied workloads.</li>
+<li>If you aren't sure, both have free plans with no credit card, so test one small real job on each and compare the usage each reports before paying for anything.</li>
+</ul>
+<p><a class="cta" href="https://apify.com?fpr=mh5sz5" rel="sponsored nofollow">Try Apify free (affiliate link)</a></p>
+
+<h2>Related reading</h2>
+<ul>
+<li><a href="apify-pricing-explained.html">Apify pricing explained (2026): the free $5 credit, plans, compute units and Actor pricing</a></li>
+</ul>
+
+<h2>Sources (all read December 4, 2026, America/New_York)</h2>
+<ul>
+<li>Apify pricing page and FAQ: <a href="https://apify.com/pricing">https://apify.com/pricing</a></li>
+<li>Apify docs, Actor usage and resources: <a href="https://docs.apify.com/platform/actors/running/usage-and-resources">https://docs.apify.com/platform/actors/running/usage-and-resources</a></li>
+<li>Browse AI pricing, comparison table and FAQ: <a href="https://www.browse.ai/pricing">https://www.browse.ai/pricing</a></li>
+<li>Apify, Is web scraping legal?: <a href="https://blog.apify.com/is-web-scraping-legal/">https://blog.apify.com/is-web-scraping-legal/</a></li>
+<li>RFC 9309 (robots.txt): <a href="https://www.rfc-editor.org/rfc/rfc9309">https://www.rfc-editor.org/rfc/rfc9309</a>; Google Search Central robots.txt introduction: <a href="https://developers.google.com/search/docs/crawling-indexing/robots/intro">link</a></li>
+</ul>
+<p class="meta">This is a research-based article. We did not test Apify or Browse AI hands-on. Prices and features were copied from the vendors' pages on December 4, 2026 and may have changed. Affiliate disclosure: Apify links marked "affiliate link" use ToolLedger's referral code; we may earn a commission if you become a paying customer, at no extra cost to you. Browse AI links are plain official links.</p>
+</main>
+<footer>&copy; 2026 ToolLedger. Research-based comparisons compiled from public sources; prices change, so always confirm on the vendor's site. Our articles contain affiliate links (<a href="affiliate-disclosure.html">disclosure</a>).</footer></body></html>

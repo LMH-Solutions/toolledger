@@ -1,0 +1,106 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Apify pricing explained (2026): the free $5 credit, plans, compute units and Actor pricing | ToolLedger</title><meta name="description" content="Research-based breakdown of Apify&#x27;s Free, Starter, Scale and Business plans, the $5 monthly free usage, compute units, pay-per-event vs pay-per-usage Actors, proxies and add-ons, copied from Apify&#x27;s own pricing page and docs checked December 4, 2026."><link rel="canonical" href="https://lmh-solutions.github.io/toolledger/apify-pricing-explained.html"><link rel="stylesheet" href="style.css"></head><body>
+<header><a href="index.html" style="font-weight:700;font-size:20px;text-decoration:none">ToolLedger</a> <span class="meta">research-based software comparisons</span><br>
+<nav><a href="index.html">Home</a><a href="about.html">About</a><a href="affiliate-disclosure.html">Affiliate disclosure</a><a href="privacy.html">Privacy</a></nav></header>
+<main><aside class="disc"><strong>Disclosure:</strong> This page contains affiliate links. If you buy through them, we earn a commission at no extra cost to you. This never changes what we write. This article is <strong>research-based</strong>: it is compiled from official pricing pages, docs and program terms (linked below). We have <strong>not</strong> tested these products hands-on unless explicitly stated. <a href="affiliate-disclosure.html">Full disclosure</a>.</aside><h1>Apify pricing explained (2026): the free $5 credit, plans, compute units and Actor pricing</h1>
+<p class="meta">Research-based article. Prices and limits were copied from <a href="https://apify.com/pricing">apify.com/pricing</a> and Apify's documentation page <a href="https://docs.apify.com/platform/actors/running/usage-and-resources">Actor usage and resources</a>, both read on December 4, 2026 (morning, America/New_York). Not hands-on tested: we did not run Actors to measure cost, speed or data quality, and we do not invent ratings or testimonials. Prices are in USD and can change; confirm on Apify before you buy.</p>
+
+<p>Apify is a platform for running "Actors": small cloud programs that scrape websites, extract data, or automate browser tasks. You can run ready-made Actors from the Apify Store, or write your own. That flexibility is why the pricing looks more complicated than a normal software subscription. You pay a monthly plan fee that comes with the same amount in prepaid usage, and then each Actor run draws that usage down, at a price set either by the platform or by the Actor's developer.</p>
+<p>The Apify link below is an <strong>affiliate link</strong>; if you sign up through it and become a paying customer, ToolLedger may earn a commission at no extra cost to you. Links to apify.com/pricing and Apify documentation in the text are plain official links.</p>
+
+<p><a class="cta" href="https://apify.com?fpr=mh5sz5" rel="sponsored nofollow">See Apify (affiliate link)</a></p>
+
+<h2>The plans at a glance (checked December 4, 2026)</h2>
+<table>
+<tr><th>Plan</th><th>Monthly fee</th><th>Prepaid usage included</th><th>Pay as you go past that?</th><th>Support</th></tr>
+<tr><td>Free</td><td>$0</td><td>$5 free usage, renews monthly</td><td>No. On the free plan you are blocked until the next monthly cycle once the usage is spent.</td><td>Community</td></tr>
+<tr><td>Starter</td><td>$19/mo</td><td>$19 worth of usage</td><td>Yes</td><td>Chat</td></tr>
+<tr><td>Scale (marked "Recommended")</td><td>$199/mo</td><td>$199 worth of usage</td><td>Yes</td><td>Priority chat</td></tr>
+<tr><td>Business</td><td>$999/mo</td><td>$999 worth of usage</td><td>Yes</td><td>Account manager</td></tr>
+<tr><td>Enterprise</td><td>Custom</td><td>Custom</td><td>Custom</td><td>Custom, with SLA and custom contracts offered</td></tr>
+</table>
+<p class="meta">The pricing page has a monthly/annual toggle labelled "Bill annually -10%". The annual figures are not in the static text we read, so we only report Apify's stated 10% discount and not annual dollar prices. Prepaid usage that you do not consume <strong>expires at the end of the billing cycle</strong>; it does not roll over.</p>
+
+<h3>What each step up changes</h3>
+<table>
+<tr><th>Item (per Apify's comparison table)</th><th>Free</th><th>Starter</th><th>Scale</th><th>Business</th></tr>
+<tr><td>Compute unit (CU) price</td><td>$0.20</td><td>$0.20</td><td>$0.16</td><td>$0.13</td></tr>
+<tr><td>Max Actor RAM</td><td>16 GB</td><td>64 GB</td><td>256 GB</td><td>512 GB</td></tr>
+<tr><td>Max concurrent runs</td><td>5</td><td>32</td><td>128</td><td>256</td></tr>
+<tr><td>Apify Store pricing</td><td>Standard Store prices</td><td>Bronze discount</td><td>Silver discount</td><td>Gold discount</td></tr>
+<tr><td>Residential proxies</td><td>$8/GB</td><td>$8/GB</td><td>$7.50/GB</td><td>$7/GB</td></tr>
+<tr><td>Datacenter proxy IPs</td><td>5 included</td><td>30 included, then $1/IP</td><td>200 included, then $0.80/IP</td><td>500 included, then $0.60/IP</td></tr>
+<tr><td>Google SERP proxies</td><td>$2.50 / 1,000 SERPs</td><td>$2.50 / 1,000</td><td>$2 / 1,000</td><td>$1.70 / 1,000</td></tr>
+<tr><td>Unblocker</td><td>$1.50 / 1,000 requests</td><td>$1.50 / 1,000</td><td>$1.25 / 1,000</td><td>$1 / 1,000</td></tr>
+<tr><td>Personal tech training</td><td>-</td><td>$150/hour</td><td>1 hour per quarter included</td><td>1 hour per month included</td></tr>
+</table>
+<p>Apify also lists storage and data-transfer rates (for example, dataset writes at $0.005 per 1,000 and external data transfer at $0.20/GB on Free and Starter, falling slightly on Scale and Business). The full grid is on <a href="https://apify.com/pricing">apify.com/pricing</a>.</p>
+
+<h2>Compute units: how platform usage is measured</h2>
+<p>Apify's docs define platform usage as a bundle of compute units, data transfer, proxy traffic and storage operations. A <strong>compute unit (CU)</strong> is memory allocated to a run multiplied by how long it lasts: 1 GB of RAM for 1 hour is 1 CU. Apify's docs give an example for Crawlee-based Actors: 1 GB &times; 1 hour = 2 GB &times; 0.5 hours = 1 CU, so doubling memory roughly halves the run time and uses about the same CU.</p>
+<p>A few facts from the same docs page that affect cost:</p>
+<ul>
+<li>Run memory must be a power of 2 from 128 MB to 32,768 MB, and the CPU you get scales with memory (for example 4,096 MB is 1 CPU core, and 1,024 MB is 1/4 core). For the first 10 seconds a run can get extra CPU at no extra cost.</li>
+<li>Apify's suggested starting memory for Crawlee-based Actors is 4,096 MB. Actors that render pages in a browser (Puppeteer or Playwright) need at least 1,024 MB, and Apify says large sites such as Google Maps need at least 4,096 MB to run at full speed.</li>
+<li>Your plan's account memory limit is shared by all runs and builds running at the same time.</li>
+<li>Where you can read what a run cost: the Runs tab, "Usage" column in Apify Console. Apify notes that a run's total uses the prices from when it ran, while the line-item breakdown uses current prices, so they may not add up if prices changed.</li>
+</ul>
+<p><strong>Arithmetic, not a measurement:</strong> at the $0.20 per CU rate shown for Free and Starter, one CU costs $0.20, so a run using 4 GB of RAM for 15 minutes would be 1 CU (about $0.20) of compute, before any proxy, storage or data-transfer charges. If you spent the whole $5 free credit on compute alone, that would be 25 CU. We did not run anything to confirm real-world figures; Apify's FAQ itself says the easiest way to learn an Actor's usage is a test run.</p>
+
+<h2>How Store Actors are priced</h2>
+<p>Apify's FAQ says every Actor in the Apify Store uses one of two pricing models, and each Actor's page says which applies:</p>
+<ul>
+<li><strong>Pay per event.</strong> You pay a fixed price for events the developer defines, such as starting the Actor or returning a result. Most pay-per-event Actors include platform usage in the event price, but some charge for it separately, so read the Actor's pricing section.</li>
+<li><strong>Pay per usage.</strong> The developer charges nothing extra, and you only pay the platform usage (compute units, data transfer, storage operations, and residential or SERP proxies) the run consumes.</li>
+</ul>
+<p>Both models draw down your plan's prepaid usage, and on paid plans any excess goes onto your next invoice. Apify's pricing page gives three worked examples on the Starter plan, labelled "Costs vary by Actor run": <em>Instagram Scraper</em> at $2.30 for 1,000 results (pay per event); <em>Website Content Crawler</em> at platform usage of $0.20 per CU (pay per usage); and <em>Google Trends Scraper</em> at $1 for 1,000 results plus platform usage (pay per event). These are Apify's examples, not our estimates. Older guides sometimes describe "rental" Actors with a flat monthly fee; the pricing page we read today lists only the two models above.</p>
+
+<h3>Example: pay-per-event Actors by this site's publisher</h3>
+<p><strong>Conflict of interest:</strong> ToolLedger's publisher, LMH Solutions, built and publishes three Actors in the Apify Store. We list them only as examples of pay-per-event pricing; we make no quality, accuracy or popularity claims about them, and we have no rating data to report. Prices below are the "from" prices on each Store page on December 4, 2026.</p>
+<table>
+<tr><th>Actor</th><th>What its README says it does</th><th>Store page "from" price</th></tr>
+<tr><td><a href="https://apify.com/lmhsolutions/company-contact-extractor">Company Contact Extractor</a></td><td>Pulls emails, phones, social links and address from company website URLs; per its README, a site is charged only when an email or phone is found.</td><td>$5.00 / 1,000 company sites extracted</td></tr>
+<tr><td><a href="https://apify.com/lmhsolutions/company-dossier">Company Dossier</a></td><td>Returns cited company records from SEC EDGAR, UK Companies House, several US state registries and the company website.</td><td>$150.00 / 1,000 full dossiers (README lists $0.03 basic / $0.15 full)</td></tr>
+<tr><td><a href="https://apify.com/lmhsolutions/web-page-to-markdown-pdf-to-text">Web Page to Markdown &amp; PDF</a></td><td>Turns web pages, PDFs and Word files into Markdown/text for LLM and RAG use; per its README, failed or blocked URLs are free.</td><td>$1.30 / 1,000 web pages fetched</td></tr>
+</table>
+<p class="meta">These three links go to the Store pages with no affiliate parameter.</p>
+
+<h2>Other things to know before you pick a plan</h2>
+<ul>
+<li><strong>Free plan limits.</strong> Free includes full Apify Store access and requires no credit card. Its included Apify Proxy use is limited to inside the platform (Apify says it does not extend to external clients).</li>
+<li><strong>Overage.</strong> Paid plans can keep running past the prepaid amount until the usage limit you configure in billing; the excess is charged to your next invoice.</li>
+<li><strong>Add-ons.</strong> Listed on the pricing page: extra concurrent runs at $5 per run, extra Actor RAM at $1 per GB, datacenter proxy IPs from $0.60 per IP, and personal training at $150 per hour.</li>
+<li><strong>Changing plans.</strong> You can upgrade, downgrade or cancel in Billing settings. Upgrades are prorated; a cancelled subscription lasts to the end of the current cycle, though excess usage may still be billed.</li>
+<li><strong>Discounts.</strong> Apify says students get 50% off Starter, Scale and Business, startups get 30% off Scale, and nonprofits can request a personalized discount.</li>
+<li><strong>Building your own Actors.</strong> The page advertises $500 of free usage for 6 months for people building their own Actors and AI agents, "along with other benefits." Read the terms on Apify before relying on it.</li>
+</ul>
+
+<h2>Who each plan suits (our reading of the published terms)</h2>
+<ul>
+<li><strong>Free ($5/month):</strong> trying out Store Actors on small jobs. Because the free plan has no pay-as-you-go, a heavy job will simply stop until the next cycle.</li>
+<li><strong>Starter ($19/month):</strong> regular small scraping or automation jobs. You get pay-as-you-go overage, chat support, and the Bronze Store discount.</li>
+<li><strong>Scale ($199/month) and above:</strong> sustained, higher-volume use, where the lower CU price ($0.16) and larger Store discounts begin to matter. We can't say at what volume that pays off, because it depends entirely on the Actors you run.</li>
+</ul>
+<p>If you would rather not manage Actors and compute units at all, a point-and-click tool may suit you better; see <a href="apify-vs-browse-ai.html">Apify vs Browse AI (2026)</a>, which compares how each bills for the data you collect.</p>
+
+<h2>Scraping legally and ethically (short version)</h2>
+<p>Pricing is only half the question. Before you scrape anything: check the site's <code>robots.txt</code> (a standard, <a href="https://www.rfc-editor.org/rfc/rfc9309">RFC 9309</a>, that tells crawlers which paths they should not fetch; it is a request protocol, not access control, and ignoring it can still create problems); read the site's terms of service; avoid anything behind a login wall; and treat personal data (names, emails, phone numbers of individuals) as regulated under laws such as the EU's GDPR. Apify's own explainer <a href="https://blog.apify.com/is-web-scraping-legal/">Is web scraping legal?</a> (dated February 10, 2026) says scraping publicly available data is generally legal but that personal data, intellectual property, data behind logins and terms of service call for care. This is general information, not legal advice. See also <a href="apify-vs-browse-ai.html">our Apify vs Browse AI article</a>, which covers this in more detail.</p>
+
+<h2>Sources (all read December 4, 2026, America/New_York)</h2>
+<ul>
+<li>Apify pricing page and FAQ: <a href="https://apify.com/pricing">https://apify.com/pricing</a></li>
+<li>Actor usage and resources (compute units, memory, CPU): <a href="https://docs.apify.com/platform/actors/running/usage-and-resources">https://docs.apify.com/platform/actors/running/usage-and-resources</a></li>
+<li>Apify Store pages for the three LMH Solutions Actors, linked above</li>
+<li>Is web scraping legal? <a href="https://blog.apify.com/is-web-scraping-legal/">https://blog.apify.com/is-web-scraping-legal/</a></li>
+<li>Robots Exclusion Protocol: <a href="https://www.rfc-editor.org/rfc/rfc9309">RFC 9309</a></li>
+</ul>
+<p class="meta">This is a research-based article. We did not test Apify hands-on. Prices and features were copied from Apify's pages on December 4, 2026 and may have changed. Affiliate disclosure: the "See Apify" button and any link marked as an affiliate link points to Apify through ToolLedger's referral code; if you become a paying customer we may earn a commission at no extra cost to you. Our research does not change based on that.</p>
+
+<p><a class="cta" href="https://apify.com?fpr=mh5sz5" rel="sponsored nofollow">Try Apify (affiliate link)</a></p>
+
+<h2>Related reading</h2>
+<ul>
+<li><a href="apify-vs-browse-ai.html">Apify vs Browse AI (2026): code-optional platform or no-code robots? Pricing and legal limits compared</a></li>
+</ul>
+</main>
+<footer>&copy; 2026 ToolLedger. Research-based comparisons compiled from public sources; prices change, so always confirm on the vendor's site. Our articles contain affiliate links (<a href="affiliate-disclosure.html">disclosure</a>).</footer></body></html>
