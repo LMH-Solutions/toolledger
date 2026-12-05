@@ -5,3 +5,7 @@ td,th{border:1px solid #ccc;padding:6px 8px;text-align:left;vertical-align:top}t
 .disc{background:#fff8e1;border:1px solid #f0d58c;padding:10px 14px;font-size:14px;border-radius:6px;margin:16px 0}
 .gear{background:#f6f7f9;border:1px solid #ddd;padding:10px 14px;font-size:15px;border-radius:6px;margin:16px 0}
 .cta{display:inline-block;background:#0b57d0;color:#fff;padding:8px 14px;border-radius:6px;text-decoration:none}.meta{color:#666;font-size:14px}
+.newsletter{background:#f6f7f9;border:1px solid #ddd;padding:16px 18px;border-radius:6px;margin:32px 0 8px}
+.newsletter h2{margin:0 0 8px;font-size:1.2em;line-height:1.3}
+.newsletter p{margin:0 0 12px}
+.newsletter p:last-child{margin:0}
