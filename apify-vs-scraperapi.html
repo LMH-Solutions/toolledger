@@ -1,0 +1,124 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Apify vs ScraperAPI (2026): pricing, free plans and who each suits | ToolLedger</title><meta name="description" content="Research-based comparison of Apify and ScraperAPI: free plans and trials, monthly and annual prices, how each bills (prepaid usage and compute units vs API credits per request), what happens when you run out, and who should pick which. Prices read live December 8, 2026."><link rel="canonical" href="https://lmh-solutions.github.io/toolledger/apify-vs-scraperapi.html"><link rel="stylesheet" href="style.css"></head><body>
+<header><a href="index.html" style="font-weight:700;font-size:20px;text-decoration:none">ToolLedger</a> <span class="meta">research-based software comparisons</span><br>
+<nav><a href="index.html">Home</a><a href="about.html">About</a><a href="affiliate-disclosure.html">Affiliate disclosure</a><a href="privacy.html">Privacy</a></nav></header>
+<main><aside class="disc"><strong>Disclosure:</strong> This page contains affiliate links. If you buy through them, we earn a commission at no extra cost to you. This never changes what we write. This article is <strong>research-based</strong>: it is compiled from official pricing pages, docs and program terms (linked below). We have <strong>not</strong> tested these products hands-on unless explicitly stated. <a href="affiliate-disclosure.html">Full disclosure</a>.</aside><h1>Apify vs ScraperAPI (2026): pricing, free plans and who each suits</h1>
+<p class="meta">Research-based comparison. Apify prices come from <a href="https://apify.com/pricing">apify.com/pricing</a>. ScraperAPI prices come from <a href="https://www.scraperapi.com/pricing/">scraperapi.com/pricing</a> and the Markdown version of that page it links for AI agents (<a href="https://scraperapi.com/pricing.md">scraperapi.com/pricing.md</a>). Both were checked December 8, 2026 (morning, America/New_York). Not hands-on tested: we did not run either product, and we make no claims of our own about success rates, speed, block rates or data quality. No ratings, no testimonials. Prices are in USD, exclude tax, and can change; confirm on each vendor's site.</p>
+
+<p>Apify and ScraperAPI are often listed side by side, but they solve different parts of the scraping problem. <strong>ScraperAPI</strong> is mainly an API you call from your own code. You send it a URL and get the page back. ScraperAPI says it handles proxies, headless browsers and CAPTCHAs for you, so you can "scrape any page with a simple API call." It also sells structured-data endpoints (it names Amazon, Google and Walmart), an async service, a no-code tool called DataPipeline, and an MCP server for AI agents. <strong>Apify</strong> is a cloud platform for "Actors", which are programs that run on Apify's servers. You can run ready-made Actors from the Apify Store (the pricing page listed 153,026 when we checked) or write your own in JavaScript or Python. Put simply, ScraperAPI fetches pages for a scraper you write and run yourself, while Apify can host the whole scraper, its schedule and its stored results.</p>
+<p><strong>Disclosure:</strong> Apify links marked "affiliate link" earn ToolLedger a commission if you become a paying customer. ScraperAPI links on this page are official links with no affiliate code, and ToolLedger is not a ScraperAPI affiliate. This does not change our research or wording.</p>
+
+<p><a class="cta" href="https://apify.com?fpr=mh5sz5" rel="sponsored nofollow">See Apify (affiliate link)</a> &nbsp; <a href="https://www.scraperapi.com/pricing/">ScraperAPI pricing (official site, not an affiliate link)</a></p>
+
+<h2>At a glance</h2>
+<table>
+<tr><th></th><th>Apify</th><th>ScraperAPI</th></tr>
+<tr><td>Style (vendors' own descriptions)</td><td>Cloud platform: run Store Actors or build your own in code; results stored on the platform</td><td>Scraping API called from your code (proxies, JS rendering, CAPTCHA handling), plus structured-data endpoints, DataPipeline (no-code) and an MCP server</td></tr>
+<tr><td>Free option</td><td>Free plan: $0 with $5 of usage a month, renewing monthly; no pay as you go; no credit card</td><td>7-day trial with 5,000 API credits, then a free plan with 1,000 credits a month and 5 concurrent threads; no credit card</td></tr>
+<tr><td>Entry paid plan</td><td>Starter $19/month ($19 of usage included, pay as you go above it)</td><td>Hobby $49/month ($44.10/month billed annually): 100,000 credits, 20 concurrent threads, US &amp; EU geotargeting</td></tr>
+<tr><td>Mid plans</td><td>Scale $199/month; $0.16 per compute unit</td><td>Startup $149 (1M credits), Business $299 (3M), Scaling $475 (5M) a month</td></tr>
+<tr><td>Higher plans</td><td>Business $999/month; $0.13 per compute unit</td><td>Professional $975 (10.5M credits), Advanced $1,975 (21.5M) a month</td></tr>
+<tr><td>Custom</td><td>Enterprise ("Need a custom plan?")</td><td>Enterprise, custom pricing, 22M+ credits</td></tr>
+<tr><td>Annual billing</td><td>"Bill annually -10%" toggle (annual dollar amounts not shown in the page text we read)</td><td>10% off; annual totals listed (for example Hobby $529.20 a year)</td></tr>
+<tr><td>When the allowance runs out</td><td>Paid plans keep running and overage goes on the next invoice, up to a usage limit you set; Free is blocked until the next monthly cycle</td><td>Scraping pauses until credits renew, unless you opt in to auto-upgrade (Hobby to Professional) or pay-as-you-go (Scaling and up)</td></tr>
+<tr><td>Unused allowance</td><td>Expires at the end of each billing cycle</td><td>No rollover; credits reset on renewal</td></tr>
+<tr><td>Refunds</td><td>No refund guarantee stated on the pricing page</td><td>"7-day no-questions-asked refund policy"; cancel anytime with no fee</td></tr>
+</table>
+
+<h2>Free options compared</h2>
+<p><strong>Apify Free</strong> gives you $5 of usage each month. You can spend it on Store Actors or on your own Actors, at $0.20 per compute unit (1 CU is 1 GB of RAM for one hour). The plan card says "Standard Store prices" (no Store discount) and "No pay as you go". The plan table lists 16 GB of Actor RAM and 5 concurrent runs. Apify's FAQ says free users are blocked until the next monthly cycle once the $5 is used. How far $5 goes depends on the Actor, because Actor developers set their own prices.</p>
+<p><strong>ScraperAPI</strong> starts with a 7-day trial that includes 5,000 API credits. Its pricing page says that after the trial "you can upgrade to a paid plan or keep scraping for free" on a free plan with 1,000 credits a month and 5 concurrent threads. One credit is one standard page request, but harder targets cost more (see below), so 1,000 credits could mean 1,000 simple pages or only 40 Google results pages.</p>
+
+<h2>How the billing models differ</h2>
+<p><strong>ScraperAPI</strong> sells monthly API credits. Credits are used for each successful request, and the cost depends on the site and the options you turn on. Its credit table, as published:</p>
+<table>
+<tr><th>Request type (ScraperAPI's table)</th><th>Credits per request</th></tr>
+<tr><td>Standard page</td><td>1</td></tr>
+<tr><td>E-commerce (Amazon, Walmart, eBay)</td><td>5</td></tr>
+<tr><td>SERP (Google, Bing, including subdomains)</td><td>25</td></tr>
+<tr><td>Social (LinkedIn)</td><td>30</td></tr>
+<tr><td>Bot-protection bypass (Cloudflare, DataDome, PerimeterX/HUMAN, Akamai)</td><td>10</td></tr>
+<tr><td>JS rendering, premium proxies or screenshot (each)</td><td>10</td></tr>
+<tr><td>Premium proxies + JS rendering</td><td>25</td></tr>
+<tr><td>Ultra Premium / Ultra Premium + JS rendering (paid plans only)</td><td>30 / 75</td></tr>
+<tr><td>Geotargeting, sessions, device type, output format, auto parsing</td><td>Free</td></tr>
+</table>
+<p>ScraperAPI says it charges only for successful responses (200 and 404) and for requests you cancel after 70 seconds. Each response reports its cost in an <code>sa-credit-cost</code> header, and a <code>max_cost</code> setting caps what any single request can use. If you go over your concurrent-thread limit, you get a 429 response, with no extra charge.</p>
+<p><strong>Apify</strong> has two layers. Each plan includes prepaid usage of $5, $19, $199 or $999 a month. That usage pays for platform resources: compute units, proxies (residential from $8/GB on Free and Starter, Google SERP proxies $2.50 per 1,000 SERPs on Free and Starter), storage and data transfer. It also pays for per-Actor prices. Apify says most Store Actors use <em>pay per event</em> pricing (a listed price per result or event). Others use <em>pay per usage</em>, where you pay only for platform usage, and some charge both. Its pricing page gives Starter-plan examples: $2.30 per 1,000 results for an Instagram Scraper, and $1 per 1,000 results plus platform usage for a Google Trends Scraper. Apify also says platform-usage costs depend on "the number of retries when a request fails". That differs from ScraperAPI's charge-only-on-success rule.</p>
+<p><strong>Arithmetic, not a measurement:</strong> ScraperAPI Hobby works out to $0.49 per 1,000 credits ($49 for 100,000). Larger plans cost less per credit, about $0.15 on Startup, about $0.10 on Business and about $0.09 from Scaling up. Credits per request change the real cost a lot. At 25 credits per Google request, Hobby's 100,000 credits cover 4,000 Google requests a month, which is about $12.25 per 1,000. At 10 credits for a JS-rendered page, they cover 10,000 pages. Apify's cost per 1,000 results is set by each Actor and the resources it uses, so the two can't be compared one to one. Apify's FAQ says the easiest way to estimate an Actor's cost "is to perform a test run." ScraperAPI points to the Domain Cost Estimator in its dashboard.</p>
+
+<h2>Plans side by side</h2>
+<table>
+<tr><th>ScraperAPI plan</th><th>Monthly / billed annually (per month)</th><th>Credits a month</th><th>Concurrent threads</th><th>Geotargeting</th></tr>
+<tr><td>Free (after trial)</td><td>$0</td><td>1,000</td><td>5</td><td>not stated</td></tr>
+<tr><td>Hobby</td><td>$49 / $44.10</td><td>100,000</td><td>20</td><td>US &amp; EU</td></tr>
+<tr><td>Startup</td><td>$149 / $134.10</td><td>1,000,000</td><td>50</td><td>US &amp; EU</td></tr>
+<tr><td>Business</td><td>$299 / $269.10</td><td>3,000,000</td><td>100</td><td>Country-level</td></tr>
+<tr><td>Scaling ("Most popular")</td><td>$475 / $427.50</td><td>5,000,000</td><td>200</td><td>Country-level</td></tr>
+<tr><td>Professional</td><td>$975 / $877.50</td><td>10,500,000 (plus a "limited offer" of 250K bonus credits)</td><td>300</td><td>Country-level</td></tr>
+<tr><td>Advanced</td><td>$1,975 / $1,777.50</td><td>21,500,000 (plus a "limited offer" of 500K bonus credits)</td><td>500</td><td>Country-level</td></tr>
+</table>
+<table>
+<tr><th>Apify plan</th><th>Monthly</th><th>Prepaid usage</th><th>Compute unit</th><th>Max concurrent runs</th><th>Actor RAM</th></tr>
+<tr><td>Free</td><td>$0</td><td>$5</td><td>$0.20</td><td>5</td><td>16 GB</td></tr>
+<tr><td>Starter</td><td>$19</td><td>$19</td><td>$0.20</td><td>32</td><td>64 GB</td></tr>
+<tr><td>Scale</td><td>$199</td><td>$199</td><td>$0.16</td><td>128</td><td>256 GB</td></tr>
+<tr><td>Business</td><td>$999</td><td>$999</td><td>$0.13</td><td>256</td><td>512 GB</td></tr>
+</table>
+<p>"Concurrent threads" (ScraperAPI: requests in flight at once) and "concurrent runs" (Apify: whole Actor runs at once, each of which can make many requests) measure different things. Don't compare those numbers directly.</p>
+
+<h2>Inconsistencies we noticed on the vendors' pages</h2>
+<ul>
+<li><strong>ScraperAPI geotargeting wording:</strong> the plan cards say "Geotargeting: Global" from Business up, while the comparison table says "Country-level". The Markdown page combines the two as "Global, country-level". Hobby and Startup are "US &amp; EU only" in every version.</li>
+<li><strong>ScraperAPI free plan visibility:</strong> the HTML pricing page leads with the 7-day trial (5,000 credits) and mentions the 1,000-credit free plan only in its FAQ. The Markdown version lists the free plan as a plan.</li>
+<li><strong>Are add-on credits added on top?</strong> The HTML FAQ says bot-protected sites "add 10 credits per request". The credit table lists bot-protection bypass and JS rendering as "10 credits" without saying whether that is added to a domain's base cost (for example Amazon's 5). The table also prices premium proxies + JS rendering at 25, not 10 + 10. Check the <code>sa-credit-cost</code> header or the Domain Cost Estimator for your real target.</li>
+<li><strong>Pay-as-you-go rate not published:</strong> ScraperAPI describes pay-as-you-go as "a fixed per-credit rate," but the pricing page doesn't state the rate.</li>
+<li><strong>"Limited offer" bonus credits:</strong> the Professional and Advanced bonus credits show no end date.</li>
+<li><strong>Apify card wording changed overnight:</strong> between December 7 and December 8, Apify reworded its plan cards (for example "$19 to spend in Apify Store or on your own Actors" became "$19 worth of usage", and "Bronze/Silver/Gold" discounts became "Store discounts", "Larger" and "Largest"). Plan prices, compute-unit prices and the plan table did not change.</li>
+<li><strong>Apify annual prices:</strong> Apify offers "-10%" for annual billing, but the annual dollar amounts were not in the page text we read.</li>
+</ul>
+
+<h2>Where ScraperAPI is better (based on its published terms)</h2>
+<ul>
+<li><strong>You already have scraper code.</strong> If you have a script and only need fetching, proxy rotation, JS rendering and unblocking, an API call is a smaller change than moving your scraper onto a new platform.</li>
+<li><strong>Simple unit price.</strong> One credit is one standard page. Its published table sets the multipliers for harder sites, and you're charged only for successful (200/404) responses.</li>
+<li><strong>Request concurrency on entry plans.</strong> Hobby lists 20 concurrent threads and Startup 50, for simple fetch-and-parse jobs.</li>
+<li><strong>Refund policy.</strong> ScraperAPI states a "7-day no-questions-asked refund policy". Apify's pricing page doesn't state a refund guarantee.</li>
+<li><strong>A hard spending ceiling by default.</strong> On Hobby, Startup and Business, scraping pauses when credits run out unless you opt in to auto-upgrade, so the bill can't grow past the plan without your opt-in.</li>
+</ul>
+
+<h2>Where Apify is better (based on its published terms)</h2>
+<ul>
+<li><strong>Lower entry price.</strong> Starter is $19 a month, compared with ScraperAPI Hobby at $49. Apify Free also renews $5 of usage every month, compared with ScraperAPI's 1,000 credits.</li>
+<li><strong>Ready-made scrapers for non-coders.</strong> The Apify Store listed 153,026 Actors when we checked. If one covers your source, you configure it and run it with no code. Quantity isn't quality, so check the specific Actor's page, price and maintenance before relying on it. ScraperAPI's no-code option is DataPipeline. Its structured-data endpoints cover named domains.</li>
+<li><strong>Hosting, scheduling and storage in one place.</strong> Actors run on Apify's servers, and results land in Apify datasets and key-value stores (priced in the plan table). With ScraperAPI, your own code and its hosting still have to run somewhere.</li>
+<li><strong>Keeps running past the allowance on paid plans.</strong> Overage goes on the next invoice up to a limit you set. ScraperAPI's pay-as-you-go starts only at the $475 Scaling plan.</li>
+<li><strong>Discounts:</strong> Apify says students get 50% off Starter, Scale and Business, and startups 30% off Scale. It also advertises $500 of free usage for 6 months for building your own Actors and AI agents (see its page for eligibility).</li>
+</ul>
+
+<h2>Who should pick which</h2>
+<ul>
+<li>Pick <strong>ScraperAPI</strong> if you (or a developer) already write scrapers and mainly need pages fetched reliably at a known price per request, especially on sites where its credit multipliers suit your volume.</li>
+<li>Pick <strong>Apify</strong> if a ready-made Actor already covers your source, you don't want to host code yourself, or you want runs, schedules and stored results on one platform with a $0 or $19 starting point.</li>
+<li>Unsure? Neither needs a credit card to start. Use ScraperAPI's 7-day trial and Apify's free $5 on one small, real job, and compare the cost each one reports before you pay for anything.</li>
+</ul>
+<p>Whichever you choose, the tool doesn't decide whether a scrape is allowed. Check robots.txt (<a href="https://www.rfc-editor.org/rfc/rfc9309">RFC 9309</a>) and the site's terms, stay out of logged-in areas, and treat personal data carefully under laws such as the GDPR. Our <a href="apify-vs-browse-ai.html">Apify vs Browse AI</a> article has a longer checklist. This is general information, not legal advice.</p>
+<p><a class="cta" href="https://apify.com?fpr=mh5sz5" rel="sponsored nofollow">Try Apify free (affiliate link)</a></p>
+
+<h2>Related reading</h2>
+<ul>
+<li><a href="apify-pricing-explained.html">Apify pricing explained (2026): the free $5 credit, plans, compute units and Actor pricing</a></li>
+<li><a href="apify-vs-octoparse.html">Apify vs Octoparse (2026): pricing, free plans and who each suits</a></li>
+<li><a href="apify-vs-browse-ai.html">Apify vs Browse AI (2026): code-optional platform or no-code robots? Pricing and legal limits compared</a></li>
+</ul>
+
+<h2>Sources (all checked December 8, 2026, America/New_York)</h2>
+<ul>
+<li>Apify pricing page, plan table and FAQ: <a href="https://apify.com/pricing">https://apify.com/pricing</a></li>
+<li>ScraperAPI pricing page, plan comparison and FAQ (official site, not an affiliate link): <a href="https://www.scraperapi.com/pricing/">https://www.scraperapi.com/pricing/</a></li>
+<li>ScraperAPI pricing in Markdown, linked from its pricing page "for AI agents" (official site, not an affiliate link): <a href="https://scraperapi.com/pricing.md">https://scraperapi.com/pricing.md</a></li>
+<li>RFC 9309 (robots.txt): <a href="https://www.rfc-editor.org/rfc/rfc9309">https://www.rfc-editor.org/rfc/rfc9309</a></li>
+</ul>
+<p class="meta">This is a research-based article. We did not test Apify or ScraperAPI hands-on. Product descriptions and claims above are the vendors' own. Prices and limits were copied from the vendors' pages on December 8, 2026 and may have changed. Affiliate disclosure: Apify links marked "affiliate link" use ToolLedger's referral code, and we may earn a commission if you become a paying customer, at no extra cost to you. ScraperAPI links are plain official links.</p>
+</main>
+<footer>&copy; 2026 ToolLedger. Research-based comparisons compiled from public sources; prices change, so always confirm on the vendor's site. Our articles contain affiliate links (<a href="affiliate-disclosure.html">disclosure</a>). <a href="privacy.html">Privacy policy</a> (affiliate links and cookies).</footer></body></html>
