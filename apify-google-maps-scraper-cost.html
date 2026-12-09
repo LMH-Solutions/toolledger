@@ -1,0 +1,149 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Google Maps lead scraping with Apify Store Actors (2026): what it costs and the legal caveats | ToolLedger</title><meta name="description" content="Research-based look at what it costs to pull Google Maps business listings with Apify Store Actors (Google Maps Scraper, Google Maps Email Extractor, Google Maps Extractor): per-event prices by plan, worked costs for 1,000 places on the Free $5 credit vs Starter, and the legal caveats (Google&#x27;s terms, GDPR/UK GDPR, CCPA, CAN-SPAM, PECR). Prices read live December 9, 2026."><link rel="canonical" href="https://lmh-solutions.github.io/toolledger/apify-google-maps-scraper-cost.html"><link rel="stylesheet" href="style.css"></head><body>
+<header><a href="index.html" style="font-weight:700;font-size:20px;text-decoration:none">ToolLedger</a> <span class="meta">research-based software comparisons</span><br>
+<nav><a href="index.html">Home</a><a href="about.html">About</a><a href="affiliate-disclosure.html">Affiliate disclosure</a><a href="privacy.html">Privacy</a></nav></header>
+<main><aside class="disc"><strong>Disclosure:</strong> This page contains affiliate links. If you buy through them, we earn a commission at no extra cost to you. This never changes what we write. This article is <strong>research-based</strong>: it is compiled from official pricing pages, docs and program terms (linked below). We have <strong>not</strong> tested these products hands-on unless explicitly stated. <a href="affiliate-disclosure.html">Full disclosure</a>.</aside><h1>Google Maps lead scraping with Apify Store Actors (2026): what it costs and the legal caveats</h1>
+<p class="meta">Research-based article. Plan prices come from <a href="https://apify.com/pricing">apify.com/pricing</a>. Actor prices come from each Actor's public Apify Store page and pricing tab, cross-checked against the public Apify Store API. Everything was read on December 9, 2026 (morning, America/New_York). Not hands-on tested: we did not run these Actors, so we make no claims of our own about speed, data quality, coverage or how many emails you will find. Ratings and user counts below are the figures shown on the Apify Store pages that day, not ours. Prices are in USD, exclude tax, and can change; confirm on Apify before you run anything. Nothing here is legal advice.</p>
+
+<p>Lists of local businesses (plumbers in Ohio, dentists in Leeds, cafés in one zip code) are one of the most common reasons people look at web scraping. Google Maps has that data, and the <strong>Apify Store</strong> has many ready-made "Actors" that collect it, so you don't have to write a scraper. This article covers the three most-used Google Maps place scrapers there, what they charge per result, what 1,000 places actually costs on each Apify plan, and the legal points you should think about before you use the data, especially for cold email.</p>
+<p><strong>Disclosure:</strong> Apify links marked "affiliate link" earn ToolLedger a commission if you become a paying Apify customer. Other links on this page are official pages with no affiliate code. This does not change our research or wording.</p>
+
+<p><a class="cta" href="https://apify.com?fpr=mh5sz5" rel="sponsored nofollow">See Apify (affiliate link)</a></p>
+
+<h2>The short version</h2>
+<ul>
+<li>The most-used Actor, <strong>Google Maps Scraper</strong> (compass/crawler-google-places, maintained by Apify), charges per place scraped: <strong>$4.00 per 1,000 on Free, $3.00 on Starter, $2.00 on Scale and $1.50 on Business</strong>. Extras such as website contact enrichment, filters, reviews and "business leads" cost more per place.</li>
+<li>Apify's <strong>Free plan</strong> gives $5 of usage a month. On Google Maps Scraper that covers about 1,250 basic places (the Actor's pricing tab says "up to 1,250 scraped places"), but only about 833 if you add company contact enrichment.</li>
+<li><strong>Starter</strong> is $19/month and includes $19 of usage. That is about 6,333 basic places or 3,800 places with contact enrichment on Google Maps Scraper, before pay-as-you-go overage.</li>
+<li>Some add-ons are priced very differently on Free. <strong>Business leads enrichment</strong> (names, work emails, job titles) is $100.00 per 1,000 leads on Free versus $5.00 on Starter.</li>
+<li>Legally, the biggest issues are <strong>Google's own terms</strong>, which restrict bulk copying of Maps content, and <strong>personal data</strong>. Business listing fields are lower-risk than people's names and emails. Cold email adds CAN-SPAM in the US and PECR in the UK.</li>
+</ul>
+
+<h2>The three Actors and what their pages showed</h2>
+<p>All three use Apify's <strong>pay-per-event</strong> pricing: you pay a set price for each result or add-on, and the pricing tab on each page lists "Platform usage" as "Included" on every plan, so you are not billed compute units on top for these Actors. The price you pay depends on your Apify plan. Apify's pricing page labels the Store discount tiers as none on Free, Bronze on Starter, Silver on Scale and Gold on Business.</p>
+<table>
+<tr><th></th><th>Google Maps Scraper</th><th>Google Maps Email Extractor</th><th>Google Maps Extractor</th></tr>
+<tr><td>Store ID</td><td>compass/crawler-google-places</td><td>lukaskrivka/google-maps-with-contact-details</td><td>compass/google-maps-extractor</td></tr>
+<tr><td>What the page says it does (paraphrased)</td><td>Place data plus optional reviews, images, website contacts, business leads, social profiles and an AI competitor report</td><td>Google Maps places plus contact details scraped from each place's website (emails, phones, social links); contact enrichment is "enabled by default"</td><td>A "stripped-down version" of Google Maps Scraper for place details "at great speed and predictable price"</td></tr>
+<tr><td>Headline price on the page</td><td>"from $1.50 / 1,000 scraped places"</td><td>"from $2.10 / 1,000 scraped places"</td><td>"from $2.10 / 1,000 scraped places"</td></tr>
+<tr><td>Rating shown on the page</td><td>4.7 (1,823)</td><td>4.6 (221)</td><td>4.9 (233)</td></tr>
+<tr><td>Total users / monthly active users shown</td><td>734K / 51K</td><td>96K / 1.9K</td><td>106K / 1.2K</td></tr>
+</table>
+<p>One detail worth knowing: the Google Maps Extractor page itself recommends trying Google Maps Scraper, saying it "extracts even more than Google Maps Extractor can and at the same speed, but at a lower price." The prices below agree that the base price per place is lower on Google Maps Scraper.</p>
+
+<h2>Per-event prices by plan (per 1,000 events)</h2>
+<p><strong>Google Maps Scraper</strong> (compass/crawler-google-places), from its pricing tab:</p>
+<table>
+<tr><th>Event</th><th>Free</th><th>Starter</th><th>Scale</th><th>Business</th></tr>
+<tr><td>Scraped place (primary)</td><td>$4.00</td><td>$3.00</td><td>$2.00</td><td>$1.50</td></tr>
+<tr><td>Filter applied (per place, per filter)</td><td>$1.00</td><td>$1.00</td><td>$0.75</td><td>$0.53</td></tr>
+<tr><td>Additional place details</td><td>$2.00</td><td>$2.00</td><td>$1.50</td><td>$1.05</td></tr>
+<tr><td>Company contacts enrichment</td><td>$2.00</td><td>$2.00</td><td>$1.50</td><td>$1.05</td></tr>
+<tr><td>Business leads enrichment (per lead)</td><td>$100.00</td><td>$5.00</td><td>$5.00</td><td>$4.00</td></tr>
+<tr><td>Email verification (per decisive result)</td><td>$100.00</td><td>$4.00</td><td>$3.00</td><td>$2.00</td></tr>
+<tr><td>Social media profile enrichment</td><td>$100.00</td><td>$8.00</td><td>$7.00</td><td>$6.00</td></tr>
+<tr><td>Review scraped</td><td>$0.50</td><td>$0.50</td><td>$0.37</td><td>$0.26</td></tr>
+<tr><td>Image scraped</td><td>$0.50</td><td>$0.50</td><td>$0.37</td><td>$0.26</td></tr>
+<tr><td>Single competitor AI analysis</td><td>$25.00</td><td>$20.00</td><td>$18.00</td><td>$16.00</td></tr>
+</table>
+<p>Each run also has an "Actor start" event of $0.00005 per GB of run memory (minimum one), which is too small to matter in the examples below. The page says filters are charged as "places scraped * filter price * number of filters", and email verification is charged only for valid, invalid or disposable results, not for catch-all, unknown or error results.</p>
+
+<p><strong>Google Maps Email Extractor</strong> (lukaskrivka/google-maps-with-contact-details) and <strong>Google Maps Extractor</strong> (compass/google-maps-extractor), from their pricing tabs:</p>
+<table>
+<tr><th>Event</th><th>Email Extractor: Free / Starter / Scale / Business</th><th>Extractor: Free / Starter / Scale / Business</th></tr>
+<tr><td>Scraped place (primary)</td><td>$5.00 / $4.00 / $3.00 / $2.10</td><td>$5.00 / $4.00 / $3.00 / $2.10</td></tr>
+<tr><td>Company contacts enrichment</td><td>$2.50 / $2.00 / $1.50 / $1.00 (on by default)</td><td>$4.00 / $3.00 / $2.50 / $1.50</td></tr>
+<tr><td>Filter applied</td><td>$1.50 / $1.00 / $0.75 / $0.53</td><td>$1.00 / $1.00 / $0.75 / $0.55</td></tr>
+<tr><td>Additional place details</td><td>$3.00 / $2.00 / $1.50 / $1.00</td><td>$2.00 / $2.00 / $1.50 / $1.00</td></tr>
+<tr><td>Business leads enrichment</td><td>$100.00 / $7.50 / $6.50 / $5.50</td><td>$100.00 / $7.50 / $6.50 / $5.50</td></tr>
+<tr><td>Email verification</td><td>$100.00 / $4.00 / $3.00 / $2.00</td><td>$100.00 / $4.00 / $3.00 / $2.00</td></tr>
+<tr><td>Social media profile enrichment</td><td>$100.00 / $10.00 / $9.00 / $7.50</td><td>$100.00 / $10.00 / $9.00 / $7.50</td></tr>
+</table>
+<p>All prices are per 1,000 events. Both pages also list the same $0.00005 Actor start event.</p>
+
+<h2>Worked costs: 1,000 places on Free vs Starter</h2>
+<p>These are simple multiplications of the prices above. They are not measurements. Real runs can return fewer places than you ask for, and add-ons like business leads are charged per lead found, so the count can differ from the number of places.</p>
+<table>
+<tr><th>Scenario (1,000 places)</th><th>Free plan ($5 usage/month)</th><th>Starter ($19/month, $19 usage included)</th></tr>
+<tr><td>Google Maps Scraper, places only</td><td>1,000 × $0.004 = <strong>$4.00</strong> (fits in $5)</td><td>1,000 × $0.003 = <strong>$3.00</strong></td></tr>
+<tr><td>Google Maps Scraper + company contacts enrichment</td><td>1,000 × ($0.004 + $0.002) = <strong>$6.00</strong>, which is more than $5; $5 covers about 833 places</td><td>1,000 × ($0.003 + $0.002) = <strong>$5.00</strong></td></tr>
+<tr><td>Google Maps Scraper + contacts + 1 filter (e.g. only places with a website)</td><td>1,000 × $0.007 = <strong>$7.00</strong>; $5 covers about 714 places</td><td>1,000 × $0.006 = <strong>$6.00</strong></td></tr>
+<tr><td>Google Maps Scraper, places + 20 reviews each (20,000 reviews)</td><td>$4.00 + 20,000 × $0.0005 = <strong>$14.00</strong>; not possible on Free in one month</td><td>$3.00 + $10.00 = <strong>$13.00</strong></td></tr>
+<tr><td>Google Maps Email Extractor with default contact enrichment</td><td>1,000 × ($0.005 + $0.0025) = <strong>$7.50</strong>; $5 covers about 666 places</td><td>1,000 × ($0.004 + $0.002) = <strong>$6.00</strong></td></tr>
+<tr><td>Google Maps Extractor, places only</td><td>1,000 × $0.005 = <strong>$5.00</strong> (uses the whole $5; the page says "up to 1,000 scraped places" on Free)</td><td>1,000 × $0.004 = <strong>$4.00</strong></td></tr>
+<tr><td>Business leads enrichment, per 100 leads found (on top of places)</td><td>100 × $0.10 = <strong>$10.00</strong>; $5 covers 50 leads</td><td>Google Maps Scraper: 100 × $0.005 = <strong>$0.50</strong></td></tr>
+</table>
+<p>What the plans mean in practice:</p>
+<ul>
+<li><strong>Free</strong>: Apify's pricing FAQ says free users are "blocked until the next billing cycle" once the $5 is used. The plan card says "No pay as you go". So a run that needs more than $5 stops being possible until the month resets.</li>
+<li><strong>Starter</strong>: $19 of usage is included. On Google Maps Scraper, $19 ÷ $0.003 is about 6,333 basic places, or $19 ÷ $0.005 is 3,800 places with contact enrichment. Above that, Apify's FAQ says paying users "can continue using the platform and will be charged for overage until you reach the usage limit configured in the billing."</li>
+<li><strong>Scale ($199) and Business ($999)</strong> lower the per-place price (to $2.00 and $1.50 on Google Maps Scraper). They only make sense at large volumes. For example, 50,000 basic places would cost $150 on Starter prices (50,000 × $0.003), which already fits inside Starter's $19 plus $131 of overage, so the higher plan is not needed just for that.</li>
+</ul>
+<p>Apify's plan prices did not change from our earlier checks: Free $0 with $5 of usage, Starter $19, Scale $199, Business $999 a month; compute units at $0.20, $0.20, $0.16 and $0.13. See <a href="apify-pricing-explained.html">Apify pricing explained</a> for the full plan table.</p>
+
+<p><a class="cta" href="https://apify.com?fpr=mh5sz5" rel="sponsored nofollow">Try Apify free (affiliate link)</a></p>
+
+<h2>Legal and ethical caveats (read before you scrape or email)</h2>
+<p>This is a summary of public rules and guidance, not legal advice. Laws differ by country and state, and how they apply depends on what you collect and what you do with it. If you plan to build a lead list or send cold email at any scale, talk to a lawyer who knows your market.</p>
+
+<h3>1. Google's terms</h3>
+<p>Google's <a href="https://www.google.com/help/terms_maps/">Google Maps End User Additional Terms of Service</a> (page dated "Last Modified: January 27, 2026"; official site, not an affiliate link) list prohibited conduct. Among other things, users may not "copy the content" (with exceptions such as permitted uses or fair use), may not "mass download or create bulk feeds of the content (or let anyone else do so)", and may not use Google Maps to create a "business listings database, mailing list, or telemarketing list" for a service that substitutes for Google Maps. The general <a href="https://policies.google.com/terms">Google Terms of Service</a> (effective July 30, 2026; official site, not an affiliate link) also bar "using automated means to access content from any of our services in violation of the machine-readable instructions on our web pages (for example, robots.txt files...)", and list "scraping content that doesn't belong to you" as an example of conduct that can lead Google to suspend or terminate access.</p>
+<p>In plain terms: scraping Google Maps at volume sits uneasily with Google's own terms. Apify's Google Maps Scraper page says so as well. In its "Is it legal to scrape Google Maps data?" section, it says scraping publicly available data is legal but that you should "respect boundaries such as personal data and intellectual property regulations" and "factor in Google's Terms of Use." What happens if you break a website's terms depends on the jurisdiction and the facts. We can't tell you how a court would view your use case.</p>
+
+<h3>2. Personal data (GDPR, UK GDPR, CCPA)</h3>
+<ul>
+<li><strong>Business listing fields vs people.</strong> A place's name, category, address, phone and website are about a business. Reviewer names, owner and manager names, and personal work emails such as firstname@company.com relate to identifiable people, and privacy law can apply to them. Google Maps Scraper's page says reviewers' personal data (name, ID, URL and photo) is <em>included by default</em> when you scrape reviews, that you can switch it off with the "Include reviewers' data" setting, and that "You're responsible for having a legal basis to collect and use it under privacy laws." Its business leads add-on returns "full name, work email, phone number, job title, and LinkedIn profile", which is personal data.</li>
+<li><strong>EU and UK GDPR.</strong> You need a lawful basis to process personal data. For marketing to scraped contacts, people often point to "legitimate interests". The UK regulator's <a href="https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/legitimate-interests/">guidance on legitimate interests</a> (official site) describes a three-part test (purpose, necessity and balancing) and stresses people's reasonable expectations. Apify publishes its own <a href="https://docs.apify.com/legal/gdpr-information">GDPR information</a> page for its platform.</li>
+<li><strong>California (CCPA).</strong> The California Attorney General's <a href="https://oag.ca.gov/privacy/ccpa">CCPA page</a> (official site) says the law gives consumers the right to know what personal information businesses collect about them, the right to delete it, and the right to opt out of its sale or sharing. It also says the CCPA applies to many businesses, including data brokers. Whether it applies to you depends on thresholds and facts we haven't covered here.</li>
+</ul>
+
+<h3>3. Cold email: CAN-SPAM (US) and PECR (UK)</h3>
+<ul>
+<li><strong>CAN-SPAM.</strong> The US law's main requirements are in <a href="https://www.law.cornell.edu/uscode/text/15/7704">15 U.S.C. § 7704</a> (Cornell LII copy), with the FTC's rule at <a href="https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-316">16 CFR Part 316</a>. Commercial emails need a working opt-out that stays usable for at least 30 days after sending. Opt-outs must be honored within 10 business days. The message must include a "clear and conspicuous identification that the message is an advertisement or solicitation" and a valid physical postal address. Headers and subject lines must not be misleading.</li>
+<li><strong>UK PECR.</strong> The ICO's <a href="https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/electronic-and-telephone-marketing/electronic-mail-marketing/">electronic mail marketing guidance</a> (official site) says you can email corporate bodies, but "Sole traders and some partnerships are treated as individuals", so you can email them only with specific consent or under the existing-customer exception. It also says you may need to think about data protection when emailing employees at personal corporate addresses. Many small local businesses on Google Maps are sole traders, so this matters for local-business lists.</li>
+<li>Other countries have their own rules (for example, EU ePrivacy rules as implemented by each member state, and Canada's anti-spam law). Check the rules where your recipients are, not just where you are.</li>
+</ul>
+
+<h3>4. Lower-risk habits if you go ahead</h3>
+<ul>
+<li>Collect business listing fields only, and only the fields you need. Leave reviewer data off and skip people-level enrichment unless you have a clear lawful basis.</li>
+<li>Prefer uses that don't involve contacting people at all, such as market sizing, competitor mapping, or checking your own listings.</li>
+<li>If you email, keep a suppression ("do not contact") list, honor opt-outs quickly, identify yourself, and include a postal address.</li>
+<li>Write down why you are collecting the data and how long you will keep it, and delete what you don't use.</li>
+<li>Don't resell scraped lists. That is the use Google's Maps terms name most directly, and it can also bring data-broker rules into play.</li>
+</ul>
+
+<h2>Who this suits</h2>
+<ul>
+<li><strong>Testing the idea:</strong> the Free plan's $5 is enough to see real output for a few hundred to about 1,250 places on Google Maps Scraper, depending on add-ons.</li>
+<li><strong>Small, regular local-market research:</strong> Starter's $19 a month covers a few thousand places with contact enrichment at the prices above.</li>
+<li><strong>Not a fit</strong> if what you really want is a list of named people to cold-email in the EU or UK without a lawful basis. The cost is low, but the legal exposure isn't.</li>
+</ul>
+
+<p><a class="cta" href="https://apify.com?fpr=mh5sz5" rel="sponsored nofollow">Start on Apify's Free plan (affiliate link)</a></p>
+
+<h2>Related reading</h2>
+<ul>
+<li><a href="apify-pricing-explained.html">Apify pricing explained (2026): the free $5 credit, plans, compute units and Actor pricing</a></li>
+<li><a href="apify-vs-scraperapi.html">Apify vs ScraperAPI (2026): pricing, free plans and who each suits</a></li>
+<li><a href="apify-vs-octoparse.html">Apify vs Octoparse (2026): pricing, free plans and who each suits</a></li>
+<li><a href="apify-vs-browse-ai.html">Apify vs Browse AI (2026): code-optional platform or no-code robots? Pricing and legal limits compared</a></li>
+</ul>
+
+<h2>Sources (all checked December 9, 2026, America/New_York)</h2>
+<ul>
+<li>Apify pricing page, plan table and FAQ: <a href="https://apify.com/pricing">https://apify.com/pricing</a></li>
+<li>Google Maps Scraper Store page and pricing tab: <a href="https://apify.com/compass/crawler-google-places">https://apify.com/compass/crawler-google-places</a> and <a href="https://apify.com/compass/crawler-google-places/pricing">/pricing</a></li>
+<li>Google Maps Email Extractor Store page and pricing tab: <a href="https://apify.com/lukaskrivka/google-maps-with-contact-details">https://apify.com/lukaskrivka/google-maps-with-contact-details</a> and <a href="https://apify.com/lukaskrivka/google-maps-with-contact-details/pricing">/pricing</a></li>
+<li>Google Maps Extractor Store page and pricing tab: <a href="https://apify.com/compass/google-maps-extractor">https://apify.com/compass/google-maps-extractor</a> and <a href="https://apify.com/compass/google-maps-extractor/pricing">/pricing</a></li>
+<li>Apify Store API search for "google maps" (public): <a href="https://api.apify.com/v2/store?search=google%20maps">https://api.apify.com/v2/store?search=google%20maps</a></li>
+<li>Google Maps End User Additional Terms of Service (official site, not an affiliate link): <a href="https://www.google.com/help/terms_maps/">https://www.google.com/help/terms_maps/</a></li>
+<li>Google Terms of Service (official site, not an affiliate link): <a href="https://policies.google.com/terms">https://policies.google.com/terms</a></li>
+<li>ICO, legitimate interests: <a href="https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/legitimate-interests/">ico.org.uk</a>; ICO, electronic mail marketing (PECR): <a href="https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/electronic-and-telephone-marketing/electronic-mail-marketing/">ico.org.uk</a></li>
+<li>California Attorney General, CCPA: <a href="https://oag.ca.gov/privacy/ccpa">https://oag.ca.gov/privacy/ccpa</a></li>
+<li>CAN-SPAM: 15 U.S.C. § 7704 (<a href="https://www.law.cornell.edu/uscode/text/15/7704">Cornell LII</a>) and 16 CFR Part 316 (<a href="https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-316">eCFR</a>)</li>
+<li>Apify GDPR information: <a href="https://docs.apify.com/legal/gdpr-information">https://docs.apify.com/legal/gdpr-information</a></li>
+</ul>
+<p class="meta">This is a research-based article. We did not run these Actors or test their output. Product descriptions, ratings and user counts above are the figures shown on Apify's pages on December 9, 2026, and prices may have changed since. Nothing here is legal advice. Affiliate disclosure: Apify links marked "affiliate link" use ToolLedger's referral code, and we may earn a commission if you become a paying customer, at no extra cost to you. All other links are plain official links.</p>
+</main>
+<footer>&copy; 2026 ToolLedger. Research-based comparisons compiled from public sources; prices change, so always confirm on the vendor's site. Our articles contain affiliate links (<a href="affiliate-disclosure.html">disclosure</a>). <a href="privacy.html">Privacy policy</a> (affiliate links and cookies).</footer></body></html>
