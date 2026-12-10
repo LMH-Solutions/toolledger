@@ -1,0 +1,149 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Apify with n8n, Make or Zapier (2026): what it costs to automate scraping | ToolLedger</title><meta name="description" content="Research-based guide to running Apify Actors from n8n, Make or Zapier: what each official integration can do, how each tool bills (executions, credits, tasks), plan prices read live December 10, 2026, and worked cost estimates for a weekly Google Maps job and an hourly check."><link rel="canonical" href="https://lmh-solutions.github.io/toolledger/apify-n8n-make-zapier-cost.html"><link rel="stylesheet" href="style.css"></head><body>
+<header><a href="index.html" style="font-weight:700;font-size:20px;text-decoration:none">ToolLedger</a> <span class="meta">research-based software comparisons</span><br>
+<nav><a href="index.html">Home</a><a href="about.html">About</a><a href="affiliate-disclosure.html">Affiliate disclosure</a><a href="privacy.html">Privacy</a></nav></header>
+<main><aside class="disc"><strong>Disclosure:</strong> This page contains affiliate links. If you buy through them, we earn a commission at no extra cost to you. This never changes what we write. This article is <strong>research-based</strong>: it is compiled from official pricing pages, docs and program terms (linked below). We have <strong>not</strong> tested these products hands-on unless explicitly stated. <a href="affiliate-disclosure.html">Full disclosure</a>.</aside><h1>Apify with n8n, Make or Zapier (2026): what it costs to automate scraping</h1>
+<p class="meta">Research-based article. Every price and integration detail below was read on the vendors' public pages on December 10, 2026 (morning, America/New_York): <a href="https://apify.com/pricing">apify.com/pricing</a>, Apify's integration docs for n8n, Make and Zapier, and the n8n, Make and Zapier pricing pages. Not hands-on tested: we did not build or run these workflows, so there are no speed, reliability or ease-of-use claims of our own here. The cost examples are our own arithmetic from the published prices and billing rules, not measured bills. Prices are in USD, exclude tax, and can change; confirm on each vendor's page before you buy.</p>
+
+<p>Apify runs the scraper (an "Actor"). A workflow tool such as <strong>n8n</strong>, <strong>Make</strong> or <strong>Zapier</strong> decides when to run it and where the results go: a Google Sheet, a CRM, Slack, an email. All three have an Apify integration documented on Apify's own docs. That means you usually pay <strong>two bills</strong>: Apify for the scraping, and the workflow tool for moving the data. This guide covers what each integration can do and how each tool counts usage. Those counting rules differ a lot, and they decide which one is cheapest for your job.</p>
+<p><strong>Disclosure:</strong> Apify links marked "affiliate link" earn ToolLedger a commission if you become a paying Apify customer, at no extra cost to you. n8n, Make and Zapier links are official pages with no affiliate code (we are not in their affiliate programs). This does not change our research or wording.</p>
+
+<p><a class="cta" href="https://apify.com?fpr=mh5sz5" rel="sponsored nofollow">See Apify (affiliate link)</a></p>
+
+<h2>The short version</h2>
+<ul>
+<li><strong>Apify's side of the bill is the same whichever tool you pick.</strong> Free is $0 with $5 of usage a month and no pay-as-you-go; Starter is $19/month with $19 of usage plus pay-as-you-go; Scale $199; Business $999. Store Actors mostly charge per result (for example Google Maps Scraper: $4.00 per 1,000 places on Free, $3.00 on Starter).</li>
+<li><strong>n8n bills per workflow execution</strong>, "regardless of complexity": one run of the whole workflow counts once, however many steps or rows it handles. Cloud Starter is $20/month billed annually or $24 monthly for 2.5K executions; Pro is $50 or $60 for 10K. There is also a self-hosted Community Edition on GitHub. The Apify node is a community node (<code>@apify/n8n-nodes-apify</code>).</li>
+<li><strong>Make bills per credit</strong>: "each module action ... counts as one credit". Free gives 1,000 credits/month. At 10,000 credits a month, Core is $16 monthly or $12 billed annually, Pro $28 or $21, and Teams $51 or $38.</li>
+<li><strong>Zapier bills per task</strong>: each successful action is a task; triggers and polling don't count. Free is 100 tasks a month with two-step Zaps only. Professional starts at $29.99 monthly or $19.99 billed yearly for 750 tasks, and Team starts at $103.50 or $69 for 2,000 tasks.</li>
+<li><strong>Rule of thumb from those rules:</strong> if one run moves many rows, n8n's per-execution billing is the most forgiving. Make and Zapier charge more as rows go up, unless you batch the rows into one step.</li>
+</ul>
+
+<h2>Apify's side of the bill (same for all three)</h2>
+<p>From apify.com/pricing on December 10, 2026 (monthly billing; the page also offers "Bill annually -10%"):</p>
+<table>
+<tr><th></th><th>Free</th><th>Starter</th><th>Scale</th><th>Business</th></tr>
+<tr><td>Price</td><td>$0</td><td>$19 / month</td><td>$199 / month</td><td>$999 / month</td></tr>
+<tr><td>Usage included</td><td>$5 a month ("renews monthly")</td><td>$19</td><td>$199</td><td>$999</td></tr>
+<tr><td>Pay as you go past that</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Compute unit (1 GB RAM for 1 hour)</td><td>$0.20</td><td>$0.20</td><td>$0.16</td><td>$0.13</td></tr>
+<tr><td>Store prices</td><td>Standard</td><td>Store discounts</td><td>Larger discounts</td><td>Largest discounts</td></tr>
+</table>
+<p>The automation tool doesn't change these prices. n8n, Make and Zapier only start the Actor through Apify's API with your Apify account (API token or OAuth), so the run is billed to your Apify account exactly as if you had started it in Apify Console. Most Store Actors use pay-per-event pricing (a fixed price per result). Others bill platform usage (compute units, proxies, storage). Check the pricing tab of the Actor you plan to run. For a deeper breakdown, see <a href="apify-pricing-explained.html">Apify pricing explained</a>.</p>
+
+<h2>What each official integration can do</h2>
+<p>All three are documented on docs.apify.com. Apify notes on each page that the integration "uses a third-party service", so details can drift.</p>
+<table>
+<tr><th></th><th>n8n</th><th>Make</th><th>Zapier</th></tr>
+<tr><td>How you add it</td><td>Community node <code>@apify/n8n-nodes-apify</code>. Self-hosted: Settings &gt; Community Nodes &gt; Install. n8n Cloud: search the community node registry from the canvas (the instance owner must allow verified community nodes).</td><td>Search "Apify" in the module search bar</td><td>Choose Apify as a trigger or action in the Zap editor</td></tr>
+<tr><td>Sign-in</td><td>API token (Cloud and self-hosted) or OAuth2 (Cloud only)</td><td>OAuth (recommended) or API token</td><td>Connect your Apify account (OAuth-style "Allow Access")</td></tr>
+<tr><td>Triggers</td><td>On new Apify event: an Actor or task run reaches Succeeded, Failed, Aborted, Timed Out or Any</td><td>Watch Actor Runs, Watch Task Runs</td><td>Finished Actor run, Finished task run</td></tr>
+<tr><td>Main actions</td><td>Run an Actor, Run an Actor and get dataset, Run task (and get dataset), Web Fetch (node v0.8.0+), Get last run, run lists, Abort run</td><td>Run an Actor, Run a Task, Scrape Single URL, Make an API Call</td><td>Run Actor, Run task, Run Actor and fetch results, Web Fetch, Abort Actor run, Set key-value store record</td></tr>
+<tr><td>Reading results</td><td>Get dataset items, Get key-value store record</td><td>Get Dataset Items (search)</td><td>Fetch dataset items, Get key-value store record, Get Actor run by ID, Find last run, Search Apify Store</td></tr>
+<tr><td>AI angle in the docs</td><td>Apify Tool inside n8n's AI Agent node</td><td>Not covered in the Make guide</td><td>Build Zaps from Claude, ChatGPT and other AI tools via Zapier MCP</td></tr>
+</table>
+
+<h3>Long runs: the timeout catch</h3>
+<p>Scrapes can take minutes, so each doc warns about waiting for a run to finish:</p>
+<ul>
+<li><strong>Zapier:</strong> "Run synchronously" defaults to Yes and waits for the run, which "can't exceed 1 hour". Apify says "Run Actor and fetch results" "works best for Actors that finish in under 5 minutes". For longer runs, start the Actor without waiting and pick up the results with Fetch Dataset Items or a second Zap triggered by "Finished Actor run".</li>
+<li><strong>Make:</strong> Apify's guide says Make "imposes a hard timeout for synchronous runs", which varies by plan. For long runs it recommends the asynchronous pattern: "Watch Actor Runs" in one scenario, then Get Dataset Items. Make's pricing table lists a maximum scenario execution time of 5 minutes on Free and 40 minutes on Core, Pro, Teams and Enterprise.</li>
+<li><strong>n8n:</strong> the Run Actor operation has a "Wait for finish" option, and the trigger can start a separate workflow when a run ends. n8n's pricing table lists a maximum execution duration of 5 minutes on Cloud Starter and 40 minutes on Pro and Enterprise. Our reading: on Starter, waiting for a long Actor run inside one workflow could hit that limit, so the trigger pattern is the safer choice. We did not test this.</li>
+</ul>
+
+<h2>How each tool counts usage, and what the plans cost</h2>
+
+<h3>n8n: per workflow execution</h3>
+<p>n8n's pricing page: "An execution is a single run of your entire workflow. It doesn't matter how many steps are in the workflow or how much data it processes." It also says all plans include "unlimited users and workflows and every integration".</p>
+<table>
+<tr><th>n8n plan (Cloud unless noted)</th><th>Billed monthly</th><th>Billed annually</th><th>Executions / month</th><th>Notes from the page</th></tr>
+<tr><td>Starter</td><td>$24 / mo</td><td>$20 / mo</td><td>2.5K</td><td>5 concurrent executions; max execution 5 min; 1 shared project</td></tr>
+<tr><td>Pro</td><td>$60 / mo</td><td>$50 / mo</td><td>10K</td><td>Up to 50 concurrent; max execution 40 min; 3 shared projects</td></tr>
+<tr><td>Business (self-hosted only)</td><td>$960 / mo</td><td>$800 / mo</td><td>40K</td><td>SSO/LDAP, Git version control, queue mode; under-20-employee startups can apply for 50% off</td></tr>
+<tr><td>Enterprise</td><td colspan="2">Contact sales</td><td>Custom</td><td>Cloud or self-hosted</td></tr>
+<tr><td>Community Edition</td><td colspan="2">No price listed on the pricing page</td><td>n/a</td><td>"A standard, self-hosted version of n8n is available on GitHub"; you run and pay for the server</td></tr>
+</table>
+<p>The Cloud free trial includes 1,000 executions, 5 concurrent executions and a 180-second execution timeout, with no credit card needed. The page shows "Save 17%" for annual billing. On overages, the page lists "Capped" for Starter and Pro and says workflows keep running but "overage charges may apply". It doesn't publish an overage rate. Note: when we fetched the page without a browser, the static copy showed euro prices (20€, 50€ and 667€ billed annually). The dollar figures above are what the page displayed in a US-English browser session.</p>
+
+<h3>Make: per credit (module action)</h3>
+<p>Make's pricing page: "Each module action in your scenario, like adding a Google Sheet row or fetching Gmail account data, counts as one credit." It lists reading, searching, creating, updating, transforming, aggregating and iterating data as credit-using actions. Router and error-handler modules don't count. Credits replaced operations as Make's billing unit "As of August 27".</p>
+<table>
+<tr><th>Make plan (at 10,000 credits/month)</th><th>Billed monthly</th><th>Billed annually</th><th>Per 1,000 credits (monthly / annual)</th><th>Notes from the page</th></tr>
+<tr><td>Free</td><td colspan="2">$0 (1,000 credits/month)</td><td>n/a</td><td>2 active scenarios; 15-minute minimum interval; 5-min max execution</td></tr>
+<tr><td>Core</td><td>$16 / mo</td><td>$12 / mo</td><td>$1.60 / $1.20</td><td>Unlimited active scenarios; scheduling down to the minute; Make API</td></tr>
+<tr><td>Pro</td><td>$28 / mo</td><td>$21 / mo</td><td>$2.80 / $2.10</td><td>Priority execution, custom variables, full-text log search</td></tr>
+<tr><td>Teams</td><td>$51 / mo</td><td>$38 / mo</td><td>$5.10 / $3.80</td><td>Teams and team roles</td></tr>
+<tr><td>Enterprise</td><td colspan="2">Custom</td><td>n/a</td><td>Overage protection, 24/7 support</td></tr>
+</table>
+<p>Prices change with the credit tier you choose. We only read the default 10,000-credit tier. The annual view is labelled "Save 25%". Unused credits expire at the end of the term. Extra credits come in bundles of 1,000 or 10,000 "at the fixed price defined in your subscription". Code modules use "2 credits per 1 sec of code execution time".</p>
+
+<h3>Zapier: per task (successful action)</h3>
+<p>Zapier's pricing page: "A task is used each time Zapier successfully completes an action for you". "Triggers don't count toward your task limit", and Zapier "never charges you a task to check for new data". Its built-in Filter, Formatter, Paths, Delay, Looping, Sub-Zap, Digest and Storage steps don't use tasks. Zaps, AI steps, code, MCP and the SDK all draw from one shared task pool.</p>
+<table>
+<tr><th>Zapier plan (lowest tier shown)</th><th>Pay monthly</th><th>Pay yearly</th><th>Tasks / month</th><th>Notes from the page</th></tr>
+<tr><td>Free</td><td colspan="2">$0</td><td>100</td><td>Two-step Zaps; Zapier MCP</td></tr>
+<tr><td>Professional</td><td>from $29.99 / mo</td><td>from $19.99 / mo</td><td>750</td><td>Multi-step Zaps, unlimited Premium apps, webhooks</td></tr>
+<tr><td>Team</td><td>from $103.50 / mo</td><td>from $69 / mo</td><td>2,000</td><td>25 users, shared Zaps and connections, SAML SSO</td></tr>
+<tr><td>Enterprise</td><td colspan="2">Contact for pricing</td><td>Annual task limits</td><td>Unlimited users, advanced admin</td></tr>
+</table>
+<p>Zapier's page labels yearly billing "Save 33%". Higher task tiers cost more; we didn't read those prices. If you go over your limit with pay-per-task billing on, Zaps keep running "at a higher per-task rate". If it's off, they pause until the next period. Zapier's Apify app page didn't mark Apify as a Premium app on December 10. A "Limited time" banner said Zapier MCP usage is free through January 5, 2027.</p>
+
+<p><a class="cta" href="https://apify.com?fpr=mh5sz5" rel="sponsored nofollow">Start on Apify's free plan (affiliate link)</a></p>
+
+<h2>Worked estimates (our arithmetic, not measured bills)</h2>
+<p>These examples apply each tool's published counting rules to simple workflows. Real usage depends on how you build the workflow. For example, a single "add many rows" step can cost far fewer tasks or credits than one step per row, and we haven't confirmed how each Google Sheets action is counted. Treat these as rough estimates.</p>
+
+<h3>Example 1: weekly Google Maps leads into a Google Sheet</h3>
+<p>This mirrors the example in Apify's Zapier docs: every Monday, run Google Maps Scraper for "at most 50 places" and add a row per place to a sheet. That's about 4 runs and 200 places a month.</p>
+<ul>
+<li><strong>Apify:</strong> Google Maps Scraper charged $4.00 per 1,000 scraped places on Free and $3.00 on Starter (pricing tab, December 10). 200 places is about <strong>$0.80 a month on Free</strong>, well inside the $5 of free usage, before any paid add-ons such as contact enrichment.</li>
+<li><strong>n8n:</strong> one execution per weekly run is <strong>4 executions a month</strong>, a tiny share of Starter's 2.5K. You'd still pay for the plan ($20/month billed annually, $24 monthly) or run the self-hosted Community Edition on your own server.</li>
+<li><strong>Make:</strong> about 1 credit to run the Actor, 1 to get the dataset, plus about 1 per row if each row is its own module action. That's roughly 52 credits a run and about 210 a month, inside Free's 1,000 credits. But Free's 5-minute maximum execution time means waiting for a slow run in the same scenario could fail, so the asynchronous "Watch Actor Runs" pattern is safer.</li>
+<li><strong>Zapier:</strong> the schedule trigger is free. "Run Actor and fetch results" is 1 task, and a row per place is 50 tasks. That's about 51 tasks a run and <strong>about 204 tasks a month</strong>, above Free's 100. The Zap also needs more than two steps, and Free allows two-step Zaps only. So this lands on Professional (from $19.99/month billed yearly, $29.99 monthly), unless a batch "create many rows" step counts as one task. We haven't verified that.</li>
+</ul>
+
+<h3>Example 2: an hourly check of one page</h3>
+<p>Say you run Apify's Web Fetch every hour to pull one page and send the result to one other app. That's about 720 runs a month (30 days x 24).</p>
+<ul>
+<li><strong>Apify:</strong> this depends on the Actor's own pricing, which we didn't read for Web Fetch. Check its pricing tab.</li>
+<li><strong>n8n:</strong> 720 executions, inside Starter's 2.5K.</li>
+<li><strong>Make:</strong> about 2 credits a run (fetch plus one app action) is about 1,440 credits a month. That's above Free's 1,000, so Core at 10,000 credits ($16 monthly, $12 billed annually) covers it.</li>
+<li><strong>Zapier:</strong> about 2 tasks a run is about 1,440 tasks a month. That's above Professional's 750-task entry tier, so you'd need a higher task tier (price not read today).</li>
+</ul>
+<p>The pattern: Make and Zapier costs grow with steps x runs x rows, and n8n's grow only with runs. For small, infrequent jobs, Make's free 1,000 credits may be enough, so you'd pay nothing beyond Apify. For jobs that push lots of rows, n8n's per-execution model or batch steps are what keep the workflow bill down.</p>
+
+<h2>Which one should you pick?</h2>
+<ul>
+<li><strong>Pick n8n</strong> if your runs move many rows or have many steps, if you're comfortable with a community node, or if you want to self-host. It's also the one where Apify's docs show the integration used as a tool inside an AI agent workflow.</li>
+<li><strong>Pick Make</strong> if you want a visual builder with a free tier that covers small weekly jobs, and you're happy to use the trigger-based pattern for runs longer than a few minutes.</li>
+<li><strong>Pick Zapier</strong> if your other apps are already there, or if you want AI tools to build the Zap for you via Zapier MCP. Plan for paid tiers as soon as a Zap has more than two steps or a run moves dozens of rows.</li>
+<li><strong>Skip the middleman</strong> if all you need is "run on a schedule and keep the data". Apify's own Make guide notes that runs can be started from Apify Console or "a scheduler", and you can add a workflow tool later. Our <a href="apify-pricing-explained.html">pricing explainer</a> covers what those runs cost.</li>
+</ul>
+<p>Whatever you build, the data rules don't change. If the workflow collects personal data or feeds cold email, read the legal section in our <a href="apify-google-maps-scraper-cost.html">Google Maps lead scraping guide</a>.</p>
+
+<p><a class="cta" href="https://apify.com?fpr=mh5sz5" rel="sponsored nofollow">Try Apify with $5 of free monthly usage (affiliate link)</a></p>
+
+<h2>Related reading</h2>
+<ul>
+<li><a href="apify-pricing-explained.html">Apify pricing explained (2026): the free $5 credit, plans, compute units and Actor pricing</a></li>
+<li><a href="apify-google-maps-scraper-cost.html">Google Maps lead scraping with Apify Store Actors (2026): what it costs and the legal caveats</a></li>
+<li><a href="apify-vs-scraperapi.html">Apify vs ScraperAPI (2026): pricing, free plans and who each suits</a></li>
+<li><a href="apify-vs-octoparse.html">Apify vs Octoparse (2026): pricing, free plans and who each suits</a></li>
+<li><a href="apify-vs-browse-ai.html">Apify vs Browse AI (2026): code-optional platform or no-code robots? Pricing and legal limits compared</a></li>
+</ul>
+
+<h2>Sources (all checked December 10, 2026, America/New_York)</h2>
+<ul>
+<li>Apify pricing page, plan table and FAQ: <a href="https://apify.com/pricing">https://apify.com/pricing</a></li>
+<li>Google Maps Scraper pricing tab: <a href="https://apify.com/compass/crawler-google-places/pricing">https://apify.com/compass/crawler-google-places/pricing</a></li>
+<li>Apify docs, n8n integration: <a href="https://docs.apify.com/platform/integrations/n8n">https://docs.apify.com/platform/integrations/n8n</a></li>
+<li>Apify docs, Make integration: <a href="https://docs.apify.com/platform/integrations/make">https://docs.apify.com/platform/integrations/make</a></li>
+<li>Apify docs, Zapier integration: <a href="https://docs.apify.com/platform/integrations/zapier">https://docs.apify.com/platform/integrations/zapier</a></li>
+<li>n8n pricing (official site, not an affiliate link): <a href="https://n8n.io/pricing/">https://n8n.io/pricing/</a></li>
+<li>Make pricing (official site, not an affiliate link): <a href="https://www.make.com/en/pricing">https://www.make.com/en/pricing</a></li>
+<li>Zapier pricing (official site, not an affiliate link): <a href="https://zapier.com/pricing">https://zapier.com/pricing</a></li>
+<li>Zapier Apify app page (official site, not an affiliate link): <a href="https://zapier.com/apps/apify/integrations">https://zapier.com/apps/apify/integrations</a></li>
+</ul>
+<p class="meta">This is a research-based article. We didn't build or run these workflows. Integration features are as described in Apify's documentation, and plan prices are as shown on each vendor's pricing page on December 10, 2026. Prices may have changed since. Affiliate disclosure: Apify links marked "affiliate link" use ToolLedger's referral code, and we may earn a commission if you become a paying customer, at no extra cost to you. n8n, Make and Zapier links are plain official links.</p>
+</main>
+<footer>&copy; 2026 ToolLedger. Research-based comparisons compiled from public sources; prices change, so always confirm on the vendor's site. Our articles contain affiliate links (<a href="affiliate-disclosure.html">disclosure</a>). <a href="privacy.html">Privacy policy</a> (affiliate links and cookies).</footer></body></html>
