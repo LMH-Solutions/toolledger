@@ -1,0 +1,155 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Apify pay-per-event Actors explained (2026): how pay-per-event, pay-per-result and rental pricing work, with real Store examples | ToolLedger</title><meta name="description" content="Research-based explainer of how Apify Store Actors charge in 2026: pay per event, pay per event plus platform usage, and pay per usage, what happened to &quot;pay per result&quot; and &quot;rental&quot; pricing, how plan tiers change the per-event price, and real per-event prices from five Store Actors. Read live from Apify&#x27;s pricing page, docs and the public Store API on December 16, 2026."><link rel="canonical" href="https://lmh-solutions.github.io/toolledger/apify-pay-per-event-pricing-explained.html"><link rel="stylesheet" href="style.css"></head><body>
+<header><a href="index.html" style="font-weight:700;font-size:20px;text-decoration:none">ToolLedger</a> <span class="meta">research-based software comparisons</span><br>
+<nav><a href="index.html">Home</a><a href="about.html">About</a><a href="affiliate-disclosure.html">Affiliate disclosure</a><a href="privacy.html">Privacy</a></nav></header>
+<main><aside class="disc"><strong>Disclosure:</strong> This page contains affiliate links. If you buy through them, we earn a commission at no extra cost to you. This never changes what we write. This article is <strong>research-based</strong>: it is compiled from official pricing pages, docs and program terms (linked below). We have <strong>not</strong> tested these products hands-on unless explicitly stated. <a href="affiliate-disclosure.html">Full disclosure</a>.</aside><h1>Apify pay-per-event Actors explained (2026): how pay-per-event, pay-per-result and rental pricing work, with real Store examples</h1>
+<p class="meta">Research-based article. Everything below was read on December 16, 2026 (morning, America/New_York) from <a href="https://apify.com/pricing">apify.com/pricing</a> (and its Markdown version), Apify's documentation on <a href="https://docs.apify.com/actors/store">Apify Store pricing models</a>, <a href="https://docs.apify.com/actors/monetize/pay-per-event">pay-per-event</a> and <a href="https://docs.apify.com/actors/monetize/pricing-and-costs">Actor pricing and costs</a>, the Store pages and pricing tabs of the Actors named below, and the public <a href="https://api.apify.com/v2/store">Apify Store API</a>. Not hands-on tested: we did not run these Actors, so we make no claims about their speed, output quality or reliability, and we give no ratings. Counts and percentages marked "our count" or "our arithmetic" are calculations we did on Apify's public data. Prices are in USD, exclude tax, and can change; confirm on the Actor's own page before you run anything.</p>
+
+<p>If you have looked at the Apify Store, you have seen prices like "from $1.50 / 1,000 results" on one Actor and "Pay per usage" on the next. Older guides also talk about "pay per result" and "rental" Actors with a monthly fee. This article explains which of those pricing models still exist, what an "event" is, why the price you pay is often higher than the "from" price, and how to estimate a run's cost before you start it. For the plans themselves (the free $5 credit, Starter, Scale, Business and compute units), see our <a href="apify-pricing-explained.html">Apify pricing explained</a> article; we don't repeat that here.</p>
+<p><strong>Disclosure:</strong> Apify links marked "affiliate link" earn ToolLedger a commission if you become a paying Apify customer. Other links on this page are official Apify pages and docs with no affiliate code. ToolLedger's publisher, LMH Solutions, also publishes a few Actors in the Apify Store; none of them is used as an example here. Neither fact changes our research or wording.</p>
+
+<p><a class="cta" href="https://apify.com?fpr=mh5sz5" rel="sponsored nofollow">See Apify (affiliate link)</a></p>
+
+<h2>The short version</h2>
+<ul>
+<li>Apify's docs and pricing page now list <strong>two pricing models</strong> for Store Actors: <strong>pay per event</strong> and <strong>pay per usage</strong>. A pay-per-event Actor can also be set to charge platform usage on top, which Apify's pricing page calls "pay per event + usage".</li>
+<li><strong>Pay per event is by far the most common.</strong> On December 16, 2026 the public Store API returned 141,525 Actors for the pay-per-event filter and 2,917 for the free (pay-per-usage) filter: about 98% pay per event (our count).</li>
+<li><strong>"Pay per result" and "rental" are not current models.</strong> Neither appears in today's docs or pricing page, and the Store API returned <strong>0 Actors</strong> for both of its legacy filter values (PRICE_PER_DATASET_ITEM and FLAT_PRICE_PER_MONTH). Today "pay per result" is usually just a pay-per-event Actor whose main event is one result.</li>
+<li><strong>The "from" price is usually the Business-plan price.</strong> On Free you typically pay more. For example, Instagram Scraper shows "from $1.50 / 1,000 results" but charges $2.70 per 1,000 on Free and $2.30 on Starter.</li>
+<li>Some add-on events are priced very differently on Free. Google Search Results Scraper's "Google AI Mode" add-on was $200.00 per 1,000 on Free versus $5.00 on Starter.</li>
+<li>You can set a <strong>maximum charge per run</strong>; Apify's docs say you are never charged above it.</li>
+</ul>
+
+<h2>The pricing models, as Apify describes them today</h2>
+<table>
+<tr><th>Model</th><th>What you pay</th><th>Platform usage (compute, storage, proxies)</th><th>What the Store page says</th></tr>
+<tr><td>Pay per event</td><td>A fixed price for each event the developer defines, such as one result, one page, one review or starting the run</td><td>Included in the event price</td><td>"This Actor is paid per event. You are not charged for the Apify platform usage, but only a fixed price for specific events."</td></tr>
+<tr><td>Pay per event + usage</td><td>The event prices, plus the run's platform usage</td><td>Charged separately, at your plan's rates</td><td>"This Actor is paid per event and usage. You are charged both the fixed price for specific events and for Apify platform usage."</td></tr>
+<tr><td>Pay per usage</td><td>Nothing extra to the developer</td><td>You pay only the platform usage the run consumes</td><td>"This Actor is paid per platform usage. The Actor is free to use, and you only pay for the Apify platform usage..."</td></tr>
+</table>
+<p>All three draw down the prepaid usage included in your Apify plan. Apify's pricing FAQ adds that reading from or writing to a run's dataset <em>after</em> the run finishes counts as normal platform usage under every model.</p>
+
+<h3>What happened to "pay per result" and "rental"?</h3>
+<p>You will still see both terms in older tutorials and in some Actor descriptions (one Actor below describes itself as a "Pay-per-result Reddit web scraper" while its pricing tab shows pay per event). What we found on December 16, 2026:</p>
+<ul>
+<li>Apify's <a href="https://docs.apify.com/actors/store">Apify Store</a> docs page says "Every Actor in Apify Store uses one of the following pricing models" and lists only pay per event and pay per usage. The pricing page FAQ says the same: "Every Actor in Apify Store uses one of two pricing models".</li>
+<li>The docs' "Monetize Actors" page lists the same two models for developers, and its sub-pages cover pay-per-event only. The doc addresses for pay-per-result and rental pages under the monetization section returned HTTP 404 when we tried them.</li>
+<li>The public Store API still accepts <code>pricingModel</code> filter values named FLAT_PRICE_PER_MONTH (the old rental model) and PRICE_PER_DATASET_ITEM (the old per-result model), but both returned <strong>0 Actors</strong>. PAY_PER_EVENT returned 141,525 and FREE returned 2,917. (The two calls ran seconds apart and sum to 144,442; an unfiltered call returned a total of 144,434.) Apify's site navigation showed "Browse 165,540 Actors" the same morning; we don't know why that figure differs from the API total.</li>
+</ul>
+<p>So if you are choosing an Actor today, you only need to understand pay per event (with or without usage on top) and pay per usage. A per-result price is simply an event called something like "Result".</p>
+
+<h2>How a pay-per-event price is built</h2>
+<p>According to Apify's <a href="https://docs.apify.com/actors/monetize/pay-per-event">pay-per-event docs</a>, the developer defines the events and their prices, and can set a different price for each plan tier:</p>
+<ul>
+<li><strong>Primary event.</strong> The one event that "best represents the main value" of the Actor. It's the one highlighted on the Store page, for example "per 1,000 results" or "per 1,000 scraped places".</li>
+<li><strong>Synthetic events</strong>, charged automatically by Apify if the developer keeps them: <code>apify-actor-start</code> (charged when a run starts; on the Actors we checked it was $0.00005 per GB of run memory, minimum one) and <code>apify-default-dataset-item</code> (charged for each item written to the run's default dataset).</li>
+<li><strong>Custom events</strong> for anything else the developer wants to bill: an extra page, an enrichment, an AI add-on, a call to an outside API.</li>
+</ul>
+<p>Of the first 1,000 pay-per-event Actors the Store API returned (its default order), 627 had the synthetic Actor-start event, 563 used the synthetic dataset-item event, and 77 were flagged as charging platform usage on top of events (our count from the API's <code>isPPEPlatformUsagePaidByUser</code> field). That is a sample, not the whole Store.</p>
+
+<h3>Plan tiers: why the "from" price isn't your price</h3>
+<p>Each Apify plan maps to a Store discount tier. Apify's pricing page says: "FREE is Free, BRONZE is Starter, SILVER is Scale, and GOLD is Business." A developer may set lower event prices for higher tiers; the docs say discounts are optional and "Not all Actors participate". The Store's headline "from" price is the lowest tier price, which on the Actors below is the Business (GOLD) price. On the Free plan you pay the FREE-tier price, which is often the highest.</p>
+<p>Apify's docs also tell developers not to set "excessively high prices" for Free users, but allow a higher Free price "to protect your Actor from fraudulent activity or to cover third-party costs, such as LLM API calls". That is why some add-ons cost many times more on Free.</p>
+
+<h2>Real Store examples (prices read December 16, 2026)</h2>
+<p>All prices are per 1,000 events, taken from each Actor's pricing tab and matched against the public Store API the same morning. "Free plan covers" is the figure printed on the pricing tab for the $5 monthly Free credit.</p>
+
+<h3>1. Instagram Scraper (apify/instagram-scraper): pay per event, one event</h3>
+<table>
+<tr><th>Event</th><th>Free</th><th>Starter</th><th>Scale</th><th>Business</th></tr>
+<tr><td>Result (primary)</td><td>$2.70</td><td>$2.30</td><td>$1.90</td><td>$1.50</td></tr>
+<tr><td>Platform usage</td><td colspan="4">Included</td></tr>
+</table>
+<p>The pricing tab says the Free plan covers "up to 1,851 results". The simplest possible pay-per-event setup: one event, usage included. Our arithmetic: on Free you pay 80% more per result than the "from $1.50" headline ($2.70 vs $1.50). Apify's own pricing page uses this Actor as its example: on Starter, 10,000 results cost $23, which is $4 more than Starter's $19 of included usage (our arithmetic), so you would need to raise your usage limit to finish that job.</p>
+
+<h3>2. Google Search Results Scraper (apify/google-search-scraper): a primary event plus paid add-ons</h3>
+<table>
+<tr><th>Event</th><th>Free</th><th>Starter</th><th>Scale</th><th>Business</th></tr>
+<tr><td>Scraped search result page (primary)</td><td>$4.50</td><td>$2.50</td><td>$1.95</td><td>$1.80</td></tr>
+<tr><td>Add-on: Google AI Overview</td><td>$3.00</td><td>$2.00</td><td>$1.50</td><td>$1.00</td></tr>
+<tr><td>Add-on: Google AI Mode</td><td>$200.00</td><td>$5.00</td><td>$3.00</td><td>$2.00</td></tr>
+<tr><td>Add-on: Perplexity AI search</td><td>$200.00</td><td>$13.00</td><td>$10.00</td><td>$9.00</td></tr>
+<tr><td>Add-on: ChatGPT search</td><td>$200.00</td><td>$5.00</td><td>$4.00</td><td>$3.00</td></tr>
+<tr><td>Add-on: Copilot search</td><td>$200.00</td><td>$5.00</td><td>$4.00</td><td>$3.00</td></tr>
+</table>
+<p>The pricing tab lists further add-ons beyond these (Gemini search, paid results, full website page, business leads enrichment and email verification), and the Store API also shows the synthetic Actor-start event at $0.00005 per GB of run memory. The Free plan covers "up to 1,111 scraped search result pages". The event descriptions say the AI add-ons are charged per query only when that result is successfully returned. Our arithmetic: 1,000 result pages with an AI Overview captured on each would be $2.50 + $2.00 = $4.50 on Starter. A single AI Mode query costs $0.20 on Free versus $0.005 on Starter, a 40-fold difference.</p>
+
+<h3>3. Google Trends Scraper (apify/google-trends-scraper): synthetic events only</h3>
+<table>
+<tr><th>Event</th><th>Free</th><th>Starter</th><th>Scale</th><th>Business</th></tr>
+<tr><td>Result (primary; Apify's synthetic dataset-item event)</td><td>$6.00</td><td>$5.00</td><td>$4.00</td><td>$3.00</td></tr>
+<tr><td>Actor Start (per GB of run memory)</td><td colspan="4">$0.00005 each</td></tr>
+<tr><td>Platform usage</td><td colspan="4">Included</td></tr>
+</table>
+<p>The Free plan covers "up to 833 results". One thing to watch: the "How pricing works" example on Apify's pricing page still describes this Actor as "pay per event + usage" at "$1 for 1,000 results plus the platform usage". The Actor's own Store page and the Store API on the same morning showed $5.00 per 1,000 on Starter with platform usage included. The Actor's own pricing tab is where Apify's docs tell you to check, so use that.</p>
+
+<h3>4. Reddit Scraper Lite (trudax/reddit-scraper-lite): pay per event + usage</h3>
+<table>
+<tr><th>Event</th><th>Free</th><th>Starter</th><th>Scale</th><th>Business</th></tr>
+<tr><td>Result stored (primary)</td><td>$1.80</td><td>$1.53</td><td>$1.27</td><td>$1.00</td></tr>
+<tr><td>Platform usage</td><td colspan="4">Charged on top, at your plan's usage rates</td></tr>
+</table>
+<p>A community-maintained Actor whose page says it is "paid per event and usage". Our arithmetic: 10,000 results on Starter is $15.30 in event charges <em>plus</em> whatever compute, proxy and storage the run uses, which the page can't tell you in advance. For "+ usage" Actors, a small test run is the only reliable way to see the total.</p>
+
+<h3>5. Website Content Crawler (apify/website-content-crawler): pay per usage</h3>
+<p>No events at all. The pricing tab shows only platform rates: compute units at $0.20 per CU on Free and Starter, $0.16 on Scale and $0.13 on Business, plus proxy and storage rates. One compute unit is 1 GB of memory running for one hour. Apify's docs say usage for this model is "quite difficult to estimate" beforehand and suggest a small trial run. Hypothetical example (our arithmetic, not a measurement): a crawl that used 5 CU would cost $1.00 in compute on Starter, before any proxy or storage charges.</p>
+
+<h2>How to estimate a pay-per-event run before you start it</h2>
+<ol>
+<li><strong>Open the Actor's Pricing tab</strong> and find your plan's column, not the "from" price.</li>
+<li><strong>Check the platform-usage line.</strong> "Included" means the event prices are the whole bill. If the page says "paid per event and usage", add compute and proxy costs on top.</li>
+<li><strong>List every event your input will trigger.</strong> Add-ons (AI answers, enrichment, reviews, extra details) are separate events and can cost more than the primary result.</li>
+<li><strong>Multiply:</strong> expected count of each event × its price per 1,000 ÷ 1,000, then add them up.</li>
+<li><strong>Set a maximum charge for the run.</strong> Apify's Store docs: "When starting a run, you can define a maximum charge limit... you are never charged above the limit." The run's cost then appears on its detail page and in Billing → Historical usage.</li>
+<li><strong>Compare with your plan.</strong> The pricing page says paid plans pause at your included usage by default; pay as you go only starts when you raise the usage limit, up to $100 on Starter, $1,000 on Scale and $5,000 on Business. The Free plan can't add pay as you go.</li>
+</ol>
+
+<p><a class="cta" href="https://apify.com?fpr=mh5sz5" rel="sponsored nofollow">Try Apify's Free plan (affiliate link)</a></p>
+
+<h2>If you publish Actors: what pay per event means for developers</h2>
+<p>From Apify's <a href="https://docs.apify.com/actors/monetize">Monetize Actors</a>, <a href="https://docs.apify.com/actors/monetize/pay-per-event">pay-per-event</a> and <a href="https://docs.apify.com/actors/monetize/pricing-and-costs">pricing and costs</a> pages:</p>
+<ul>
+<li><strong>Revenue share:</strong> "Apify keeps 20% of your Actor's revenue as a commission." The docs give the formula <code>profit = (0.8 * revenue) - platform costs</code>.</li>
+<li><strong>Free-plan users don't count:</strong> "Users on the free plan are excluded from the calculation. They don't bring you revenue and Apify covers their platform usage costs."</li>
+<li><strong>Platform costs:</strong> on a standard pay-per-event Actor, Apify deducts the users' platform usage from your payout, so event prices have to cover it. The docs' worked example (Apify's numbers, not ours): $31 of revenue from two paid users and $4 of platform cost gives a profit of 0.8 × $31 − $4 = $20.80.</li>
+<li><strong>Passing usage to users:</strong> you can switch on "Users absorb platform costs". The docs warn this is "less transparent for users", lowers the Actor's quality score, and takes 14 days to take effect (switching it off is immediate).</li>
+<li><strong>Tiers:</strong> FREE, BRONZE, SILVER and GOLD, plus enterprise-only PLATINUM and DIAMOND. Developer platform costs also fall by tier (for example $0.20, $0.20, $0.16 and $0.13 per CU).</li>
+<li><strong>Spending limits:</strong> the platform enforces each user's per-run charge limit, and the docs tell developers to stop the run when the limit is reached and to charge for results as they are saved, not in one batch at the end.</li>
+</ul>
+
+<h2>Who each model suits</h2>
+<ul>
+<li><strong>Pay per event (usage included):</strong> the easiest to budget. Best when you know roughly how many results you need.</li>
+<li><strong>Pay per event + usage:</strong> event prices can look lower, but the total is less predictable. Do a small test run first.</li>
+<li><strong>Pay per usage:</strong> no developer fee, and the general-purpose crawlers Apify maintains use it. Cost depends on memory, run time and proxies, so it suits people willing to test and tune.</li>
+</ul>
+
+<h2>Related reading</h2>
+<ul>
+<li><a href="apify-pricing-explained.html">Apify pricing explained (2026): the free $5 credit, plans, compute units and Actor pricing</a></li>
+<li><a href="apify-google-maps-scraper-cost.html">Google Maps lead scraping with Apify Store Actors (2026): what it costs and the legal caveats</a></li>
+<li><a href="apify-n8n-make-zapier-cost.html">Apify with n8n, Make or Zapier (2026): what it costs to automate scraping</a></li>
+<li><a href="apify-vs-firecrawl.html">Apify vs Firecrawl (2026): pricing, free plans and who each suits</a></li>
+<li><a href="apify-vs-scraperapi.html">Apify vs ScraperAPI (2026): pricing, free plans and who each suits</a></li>
+<li><a href="apify-vs-octoparse.html">Apify vs Octoparse (2026): pricing, free plans and who each suits</a></li>
+<li><a href="apify-vs-browse-ai.html">Apify vs Browse AI (2026): code-optional platform or no-code robots? Pricing and legal limits compared</a></li>
+</ul>
+
+<h2>Sources (all checked December 16, 2026, America/New_York)</h2>
+<ul>
+<li>Apify pricing page and its Markdown version (plans, tier codes, "How pricing works" examples, FAQ on Store pricing and pay as you go): <a href="https://apify.com/pricing">https://apify.com/pricing</a> and <a href="https://apify.com/pricing.md">https://apify.com/pricing.md</a></li>
+<li>Apify docs, Apify Store (pricing models, maximum charge limit, Store discounts): <a href="https://docs.apify.com/actors/store">https://docs.apify.com/actors/store</a></li>
+<li>Apify docs, Monetize Actors: <a href="https://docs.apify.com/actors/monetize">https://docs.apify.com/actors/monetize</a></li>
+<li>Apify docs, Pay-per-event pricing model: <a href="https://docs.apify.com/actors/monetize/pay-per-event">https://docs.apify.com/actors/monetize/pay-per-event</a></li>
+<li>Apify docs, Actor pricing and costs (tiers, unit costs, worked example): <a href="https://docs.apify.com/actors/monetize/pricing-and-costs">https://docs.apify.com/actors/monetize/pricing-and-costs</a></li>
+<li>Apify docs glossary (pay-per-event, pay-per-usage): <a href="https://docs.apify.com/glossary">https://docs.apify.com/glossary</a></li>
+<li>Public Apify Store API, including the <code>pricingModel</code> filter counts: <a href="https://api.apify.com/v2/store">https://api.apify.com/v2/store</a> (for example <a href="https://api.apify.com/v2/store?pricingModel=PAY_PER_EVENT">?pricingModel=PAY_PER_EVENT</a>)</li>
+<li>Instagram Scraper: <a href="https://apify.com/apify/instagram-scraper/pricing">https://apify.com/apify/instagram-scraper/pricing</a></li>
+<li>Google Search Results Scraper: <a href="https://apify.com/apify/google-search-scraper/pricing">https://apify.com/apify/google-search-scraper/pricing</a></li>
+<li>Google Trends Scraper: <a href="https://apify.com/apify/google-trends-scraper/pricing">https://apify.com/apify/google-trends-scraper/pricing</a></li>
+<li>Reddit Scraper Lite: <a href="https://apify.com/trudax/reddit-scraper-lite/pricing">https://apify.com/trudax/reddit-scraper-lite/pricing</a></li>
+<li>Website Content Crawler: <a href="https://apify.com/apify/website-content-crawler/pricing">https://apify.com/apify/website-content-crawler/pricing</a></li>
+</ul>
+<p class="meta">This is a research-based article. We did not run these Actors or measure their costs. Prices are the figures shown on Apify's pages and API on December 16, 2026 and may have changed since; Actor developers can change their event prices. Affiliate disclosure: Apify links marked "affiliate link" use ToolLedger's referral code, and we may earn a commission if you become a paying customer, at no extra cost to you. All other links are plain official links.</p>
+</main>
+<footer>&copy; 2026 ToolLedger. Research-based comparisons compiled from public sources; prices change, so always confirm on the vendor's site. Our articles contain affiliate links (<a href="affiliate-disclosure.html">disclosure</a>). <a href="privacy.html">Privacy policy</a> (affiliate links and cookies).</footer></body></html>
