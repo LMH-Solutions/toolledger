@@ -1,0 +1,140 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Apify vs ScrapingBee (2026): pricing, credit costs and who each suits | ToolLedger</title><meta name="description" content="Research-based comparison of Apify and ScrapingBee: free plan ($5/mo recurring) vs free trial (1,000 credits once), monthly plans, ScrapingBee&#x27;s 1-to-75 credit multipliers, overage rules, and who each suits. Prices read live December 21, 2026."><link rel="canonical" href="https://lmh-solutions.github.io/toolledger/apify-vs-scrapingbee.html"><link rel="stylesheet" href="style.css"></head><body>
+<header><a href="index.html" style="font-weight:700;font-size:20px;text-decoration:none">ToolLedger</a> <span class="meta">research-based software comparisons</span><br>
+<nav><a href="index.html">Home</a><a href="about.html">About</a><a href="affiliate-disclosure.html">Affiliate disclosure</a><a href="privacy.html">Privacy</a></nav></header>
+<main><aside class="disc"><strong>Disclosure:</strong> This page contains affiliate links. If you buy through them, we earn a commission at no extra cost to you. This never changes what we write. This article is <strong>research-based</strong>: it is compiled from official pricing pages, docs and program terms (linked below). We have <strong>not</strong> tested these products hands-on unless explicitly stated. <a href="affiliate-disclosure.html">Full disclosure</a>.</aside><h1>Apify vs ScrapingBee (2026): pricing, credit costs and who each suits</h1>
+<p class="meta">Research-based comparison. Apify prices come from <a href="https://apify.com/pricing">apify.com/pricing</a> and <a href="https://apify.com/pricing.md">apify.com/pricing.md</a>. ScrapingBee prices and credit rules come from <a href="https://www.scrapingbee.com/pricing/">scrapingbee.com/pricing</a>, <a href="https://www.scrapingbee.com/faq/">scrapingbee.com/faq</a>, <a href="https://www.scrapingbee.com/documentation/">scrapingbee.com/documentation</a>, and ScrapingBee's dedicated API docs (<a href="https://www.scrapingbee.com/documentation/google-api/">Google</a>, <a href="https://www.scrapingbee.com/documentation/fast-search/">Fast Search</a>, <a href="https://www.scrapingbee.com/documentation/amazon/">Amazon</a>, <a href="https://www.scrapingbee.com/documentation/walmart/">Walmart</a>, <a href="https://www.scrapingbee.com/documentation/chatgpt/">ChatGPT</a>, <a href="https://www.scrapingbee.com/documentation/gemini/">Gemini</a>, <a href="https://www.scrapingbee.com/documentation/data-extraction/">Data Extraction</a>). Everything was read live on December 21, 2026 (morning, America/New_York). Not hands-on tested: we did not run either product, and we make no claims of our own about speed, block rates, data quality or uptime. No ratings, no testimonials. Cost examples are our own arithmetic from the published prices, not measured bills. Prices are in USD, exclude tax/VAT, and can change; confirm on each vendor's site.</p>
+
+<p>Apify and ScrapingBee both help you pull data from the web without managing proxy pools or headless browsers yourself, and both now support Markdown output and MCP servers for AI agents. The real difference is how they are built and how they bill. <strong>Apify</strong> is a platform and marketplace (168,411 Actors listed on its pricing page on December 21, 2026) where your monthly fee is prepaid credit toward ready-made scrapers or your own hosted code. <strong>ScrapingBee</strong> is a managed scraping API sold in fixed monthly credit bundles, where every request costs between 1 and 75 credits depending on JavaScript rendering, proxy tier, and AI extraction.</p>
+
+<p><em>Affiliate disclosure:</em> ToolLedger is an Apify affiliate. Links to Apify marked "affiliate link" use our referral link, so we may earn a commission if you sign up and pay, at no extra cost to you. ScrapingBee links are plain official links with no affiliate code, and ToolLedger is not a ScrapingBee affiliate. This does not change our research or wording. One more conflict to know about: LMH Solutions, which publishes ToolLedger, also publishes Actors on the Apify Store. None of them are used as examples here.</p>
+
+<p><a class="cta" href="https://apify.com?fpr=mh5sz5" rel="sponsored nofollow">See Apify (affiliate link)</a> &nbsp; <a href="https://www.scrapingbee.com/pricing/">ScrapingBee pricing (official site, not an affiliate link)</a></p>
+
+<h2>At a glance</h2>
+<table>
+<tr><th></th><th>Apify</th><th>ScrapingBee</th></tr>
+<tr><td>Model (vendors' own framing)</td><td>Cloud scraping platform + marketplace of ready-made Actors (168,411 listed Dec 21, 2026) + custom hosted Actors</td><td>Managed web scraping API (HTML, Markdown, JSON, screenshots) + 7 dedicated scraper APIs</td></tr>
+<tr><td>Free option</td><td><strong>Recurring free plan:</strong> $0/mo with $5/mo prepaid usage, no credit card required; full Store, API and MCP access</td><td><strong>One-time free trial:</strong> 1,000 free API credits, no credit card required (= 200 default JS-rendered requests at 5 credits each)</td></tr>
+<tr><td>Entry paid plan</td><td><strong>Starter:</strong> $19/mo ($17/mo billed annually, 10% off) — $19/mo included usage</td><td><strong>Hobby:</strong> $19/mo (VAT excl.) — 100,000 credits/mo, 25 concurrent requests</td></tr>
+<tr><td>Mid-tier plans</td><td><strong>Scale:</strong> $199/mo ($179/mo annual); <strong>Business:</strong> $999/mo ($899/mo annual)</td><td><strong>Freelance:</strong> $49/mo (250k credits); <strong>Startup:</strong> $99/mo (1M); <strong>Business:</strong> $249/mo (3M); <strong>Business+:</strong> $599/mo (8M); Enterprise $999–$5,799/mo</td></tr>
+<tr><td>Billing unit</td><td>Prepaid dollars spent on pay-per-event Store Actors or platform usage (Compute Units, proxies, storage)</td><td>Monthly API credits: 1 to 75 credits per successful request (+5 for AI extraction); failed requests not billed</td></tr>
+<tr><td>When included usage runs out</td><td>Services pause at your limit by default. Paid plans can optionally enable pay-as-you-go up to $100 / $1,000 / $5,000</td><td>No pay-as-you-go overage. Upgrade your plan for the current cycle or early-renew from the dashboard</td></tr>
+<tr><td>Unused balance / rollover</td><td>Monthly prepaid usage resets each cycle</td><td>Credits are valid for one month and do not roll over</td></tr>
+<tr><td>AI / agent tooling</td><td>API, MCP server, n8n/Make/Zapier and other integrations; pay-per-usage Website Content Crawler for RAG</td><td>Clean Markdown output, AI extraction rules (+5 credits), CLI, Remote MCP server, n8n/Make/Zapier/LangChain</td></tr>
+</table>
+
+<h2>Free plan vs free trial</h2>
+<p>This is an easy difference to miss if you only skim the homepages:</p>
+<ul>
+<li><strong>Apify's Free plan repeats every month.</strong> You get $5 of prepaid platform usage per month at $0, with no credit card required, access to the Apify Store, API, and MCP server, 16 GB max memory, and 5 concurrent runs. When the $5 runs out, services pause until the next billing cycle — there is no surprise bill.</li>
+<li><strong>ScrapingBee's free offer is a one-time 1,000-credit trial,</strong> also with no credit card required. Because JavaScript rendering (<code>render_js=True</code>) is enabled by default and costs 5 credits per successful request, 1,000 credits gives you <strong>200 default JS-rendered requests</strong> (or 1,000 plain non-JS HTML requests, 40 premium-proxy JS requests, or 13 stealth-proxy JS requests). After those 1,000 credits are gone, you need a paid plan starting at $19/mo.</li>
+</ul>
+<p>If you only run small recurring jobs each month (for example, pulling a few hundred records once a week), Apify's recurring $5/mo plan can cover light ongoing work at $0. ScrapingBee's trial is meant for testing the API before subscribing.</p>
+
+<h2>Monthly plans compared</h2>
+<h3>Apify plans (read Dec 21, 2026)</h3>
+<table>
+<tr><th>Plan</th><th>Monthly</th><th>Annual (10% off)</th><th>Included usage</th><th>Compute Unit</th><th>Max PAYG cap</th><th>Support</th></tr>
+<tr><td>Free</td><td>$0</td><td>$0</td><td>$5/mo</td><td>$0.20/CU</td><td>None (pauses)</td><td>Community</td></tr>
+<tr><td>Starter</td><td>$19</td><td>$17/mo</td><td>$19/mo</td><td>$0.20/CU</td><td>$100/mo</td><td>Chat</td></tr>
+<tr><td>Scale</td><td>$199</td><td>$179/mo</td><td>$199/mo</td><td>$0.16/CU</td><td>$1,000/mo</td><td>Priority chat</td></tr>
+<tr><td>Business</td><td>$999</td><td>$899/mo</td><td>$999/mo</td><td>$0.13/CU</td><td>$5,000/mo</td><td>Account manager</td></tr>
+</table>
+<p>On Apify, pay-as-you-go is <strong>off by default</strong>: your usage limit matches your included usage until you raise it in Billing. Extra usage is added to your next invoice, or invoiced immediately once it reaches $20 on Starter or $200 on Scale and Business. Higher plans also unlock progressively larger Apify Store Actor discounts, more memory (16 / 64 / 256 / 512 GB), and more concurrent runs (5 / 32 / 128 / 256). Apify's proxy rates on <code>apify.com/pricing.md</code> are $8 / $8 / $7.50 / $7 per GB for residential proxies, $2.50 / $2.50 / $2 / $1.70 per 1,000 SERPs, and $0.15 / $0.15 / $0.13 / $0.10 per 1,000 Unblocker units (unit not defined on the pricing page).</p>
+
+<h3>ScrapingBee plans (read Dec 21, 2026, VAT excluded)</h3>
+<table>
+<tr><th>Plan</th><th>Monthly</th><th>API credits / mo</th><th>Concurrency</th><th>Included on every plan</th></tr>
+<tr><td>Hobby</td><td>$19</td><td>100,000</td><td>25</td><td rowspan="5">JS rendering, rotating &amp; premium proxies, geotargeting (200+ countries/territories; 40+ on classic proxies), screenshots &amp; CSS/XPath extraction, all 7 dedicated APIs, team management. Priority email support starts on Business.</td></tr>
+<tr><td>Freelance</td><td>$49</td><td>250,000</td><td>50</td></tr>
+<tr><td>Startup (Recommended)</td><td>$99</td><td>1,000,000</td><td>100</td></tr>
+<tr><td>Business</td><td>$249</td><td>3,000,000</td><td>200</td></tr>
+<tr><td>Business +</td><td>$599</td><td>8,000,000</td><td>400</td></tr>
+<tr><td>Enterprise 14 – 120</td><td>$999 – $5,799</td><td>14M – 120M</td><td>500 – 900</td><td>Everything above + Priority email support + Dedicated Account Manager</td></tr>
+</table>
+<p>Notice the step sizes: ScrapingBee has much finer monthly tiers between $19 and $999 ($19, $49, $99, $249, $599), whereas Apify jumps from $19 Starter to $199 Scale — though Apify lets Starter users bridge the $19–$100 range with optional pay-as-you-go instead of committing to a higher fixed tier.</p>
+
+<h2>Understanding ScrapingBee's credit multipliers</h2>
+<p>The headline credit count on ScrapingBee's pricing page can look huge until you apply the per-request multipliers documented on <a href="https://www.scrapingbee.com/documentation/">scrapingbee.com/documentation</a>. ScrapingBee only bills for successful requests (HTTP 200, 404, or 410), and each successful call costs:</p>
+<table>
+<tr><th>Request type</th><th>Credits per successful call</th><th>Notes from ScrapingBee docs</th></tr>
+<tr><td>Classic proxy, no JS (<code>render_js=False</code>)</td><td>1</td><td>Cheapest option for static HTML pages</td></tr>
+<tr><td>Classic proxy + JS rendering (default)</td><td>5</td><td><code>render_js=True</code> is on by default</td></tr>
+<tr><td>Premium proxy, no JS</td><td>10</td><td>For harder targets that do not need a browser</td></tr>
+<tr><td>Premium proxy + JS rendering</td><td>25</td><td>5× a standard JS call</td></tr>
+<tr><td>Stealth proxy + JS rendering (<code>stealth_proxy=True</code>)</td><td>75</td><td>Currently requires JS rendering; does not support <code>infinite_scroll</code>, custom headers/cookies, <code>timeout</code>, or <code>evaluate_results</code> in <code>json_response</code></td></tr>
+<tr><td>AI extraction (<code>ai_query</code> / <code>ai_extract_rules</code>)</td><td>+5</td><td>Added on top of the base request cost (e.g., JS + AI = 10; Premium + JS + AI = 30)</td></tr>
+<tr><td>Auto-Mode (<code>mode=auto</code>)</td><td>1, 5, 10, 25, or 75</td><td>Tries cheaper configs first and bills only the one that succeeds (0 if all fail); <code>max_cost</code> caps escalation</td></tr>
+</table>
+
+<p>ScrapingBee's dedicated scraper APIs have their own fixed credit rates:</p>
+<ul>
+<li><strong>Amazon API:</strong> 5 credits per successful call with default <code>light_request=true</code> (no JS browser), or 15 credits with <code>light_request=false</code> or screenshots.</li>
+<li><strong>Walmart API &amp; Google API:</strong> 10 credits with <code>light_request=true</code>, or 15 credits for full JS-rendered requests (and Google AI Overviews).</li>
+<li><strong>Fast Search API:</strong> 10 credits per successful call.</li>
+<li><strong>ChatGPT API &amp; Gemini API:</strong> 15 credits per successful call.</li>
+<li><strong>Proxy Mode on Google:</strong> 20 credits per request (per ScrapingBee's Proxy Mode docs).</li>
+</ul>
+
+<h2>What $19/mo and $99/mo actually buy (our arithmetic)</h2>
+<p><em>Important:</em> The figures below are our own arithmetic from the published rates read December 21, 2026 — not measured bills from real runs. Actual Apify costs depend on which Store Actor or custom code you run, how many Compute Units or events it consumes, and proxy bandwidth.</p>
+<table>
+<tr><th>Workload</th><th>ScrapingBee Hobby ($19/mo, 100k credits)</th><th>ScrapingBee Startup ($99/mo, 1M credits)</th><th>Apify equivalent (published rates)</th></tr>
+<tr><td>Static HTML (no JS, classic proxy)</td><td>100,000 requests ($0.19 / 1k)</td><td>1,000,000 requests ($0.10 / 1k)</td><td rowspan="4">Depends on your Actor: $19 Starter covers 95 CUs at $0.20/CU (before proxies/storage), or pay-per-event Store Actors billed per result. Raising Starter's PAYG cap up to $99 lets you pay only for actual usage between $19 and $100 instead of a fixed $99 bundle.</td></tr>
+<tr><td>Default JS-rendered pages (5 credits)</td><td>20,000 requests ($0.95 / 1k)</td><td>200,000 requests ($0.50 / 1k)</td></tr>
+<tr><td>Premium proxy + JS (25 credits)</td><td>4,000 requests ($4.75 / 1k)</td><td>40,000 requests ($2.48 / 1k)</td></tr>
+<tr><td>Stealth proxy + JS (75 credits)</td><td>1,333 requests ($14.25 / 1k)</td><td>13,333 requests ($7.43 / 1k)</td></tr>
+<tr><td>Google SERP JSON</td><td>10,000 light / 6,666 full ($1.90–$2.85 / 1k)</td><td>100,000 light / 66,666 full ($0.99–$1.49 / 1k)</td><td>Apify's SERPs proxy is $2.50 / 1,000 SERPs on Starter ($19 = 7,600 SERPs before compute), or use a pay-per-event Store Google Search Actor.</td></tr>
+</table>
+
+<h2>Workflow and ecosystem differences</h2>
+<ul>
+<li><strong>Ready-made scrapers vs raw HTTP API:</strong> ScrapingBee gives you one clean HTTP API (plus 7 dedicated APIs for Google, Fast Search, Amazon, Walmart, ChatGPT, Gemini, and YouTube). If you want structured data from Google Maps, Instagram, TikTok, LinkedIn, Booking, or niche directories, you still write and host the crawler/parser yourself (or pay +5 credits per page for AI extraction). Apify's Store has 168,411 pre-built Actors that handle pagination, scheduling, datasets, and exports out of the box — and you can also deploy your own Node.js or Python Actors on Apify's cloud.</li>
+<li><strong>Predictable per-call math vs variable run math:</strong> On ScrapingBee, once you know whether a target needs 1, 5, 25, or 75 credits (or you set <code>mode=auto</code> with <code>max_cost</code>), your cost per URL is straightforward. On Apify, pay-per-event Actors give predictable per-result prices, but pay-per-usage Actors and custom code vary with run time, memory, and proxy GB.</li>
+<li><strong>Spiky traffic:</strong> ScrapingBee credits expire every month with no rollover, and running over means upgrading or early-renewing. Apify's Starter plan ($19/mo) with an optional PAYG cap up to $100/mo can be more forgiving if your volume swings from $15 one month to $70 the next.</li>
+</ul>
+
+<h2>Who should pick which</h2>
+<h3>Pick Apify if:</h3>
+<ul>
+<li>You want a <strong>recurring $0 free tier</strong> ($5/mo usage) for light ongoing scraping without a credit card.</li>
+<li>You want <strong>ready-made scrapers</strong> for sites beyond ScrapingBee's 7 dedicated APIs (such as Google Maps, social platforms, job boards, or real-estate listings) with built-in scheduling and dataset exports.</li>
+<li>You want to host your own full crawlers/Actors in the cloud or want optional pay-as-you-go caps ($19–$100 on Starter) for spiky monthly workloads.</li>
+</ul>
+
+<h3>Pick ScrapingBee if:</h3>
+<ul>
+<li>You already have your own code, n8n/Make workflow, or AI agent and just want a <strong>simple HTTP scraping API</strong> (or Remote MCP/CLI) that returns HTML, clean Markdown, or JSON without managing Actors or compute units.</li>
+<li>Your main targets are <strong>Google SERPs, Amazon, Walmart, ChatGPT, Gemini, or YouTube</strong> and you want fixed per-call credit pricing with failed requests excluded.</li>
+<li>You need <strong>steady, high-concurrency monthly request volume</strong> with clear mid-tier steps ($49, $99, $249, $599) and Auto-Mode escalation capped via <code>max_cost</code>.</li>
+</ul>
+
+<p><a class="cta" href="https://apify.com?fpr=mh5sz5" rel="sponsored nofollow">Try Apify's free $5/mo plan (affiliate link)</a> &nbsp; <a href="https://www.scrapingbee.com/pricing/">See ScrapingBee plans (official site, not an affiliate link)</a></p>
+
+<h2>A quick note on scraping rules</h2>
+<p>Neither tool makes scraping any website automatically legal or permitted. Before collecting data, check the target site's terms of service, <code>robots.txt</code> (<a href="https://www.rfc-editor.org/rfc/rfc9309">RFC 9309</a>), copyright rules, and applicable privacy laws (such as GDPR or CCPA) if pages include personal data.</p>
+
+<h2>Related reading</h2>
+<ul>
+<li><a href="apify-pricing-explained.html">Apify pricing explained (2026): the free $5 credit, plans, compute units and Actor pricing</a></li>
+<li><a href="apify-vs-scraperapi.html">Apify vs ScraperAPI (2026): pricing, free plans and who each suits</a></li>
+<li><a href="apify-vs-bright-data.html">Apify vs Bright Data (2026): pricing, free tiers and who each suits</a></li>
+<li><a href="apify-vs-firecrawl.html">Apify vs Firecrawl (2026): pricing, free plans and who each suits</a></li>
+<li><a href="apify-pay-per-event-pricing-explained.html">Apify pay-per-event Actors explained (2026): how pay-per-event, pay-per-result and rental pricing work, with real Store examples</a></li>
+<li><a href="apify-n8n-make-zapier-cost.html">Apify with n8n, Make or Zapier (2026): what it costs to automate scraping</a></li>
+</ul>
+
+<h2>Sources (all read live December 21, 2026)</h2>
+<ul>
+<li>Apify pricing (HTML, Store Actor count 168,411; official, affiliate link used in CTAs above): <a href="https://apify.com/pricing">https://apify.com/pricing</a></li>
+<li>Apify pricing (Markdown — plans, annual discount, CU rates, PAYG caps, proxy &amp; Unblocker table): <a href="https://apify.com/pricing.md">https://apify.com/pricing.md</a></li>
+<li>ScrapingBee pricing (Standard &amp; Enterprise plans, credits, concurrency, 1,000-credit free trial; official, not an affiliate link): <a href="https://www.scrapingbee.com/pricing/">https://www.scrapingbee.com/pricing/</a></li>
+<li>ScrapingBee FAQ (failed request billing, Auto-Mode, out-of-credits options, Markdown/MCP; official, not an affiliate link): <a href="https://www.scrapingbee.com/faq/">https://www.scrapingbee.com/faq/</a></li>
+<li>ScrapingBee HTML API documentation (credit cost table 1/5/10/25/75, +5 AI extraction, Auto-Mode <code>max_cost</code>, Stealth Proxy limitations; official, not an affiliate link): <a href="https://www.scrapingbee.com/documentation/">https://www.scrapingbee.com/documentation/</a></li>
+<li>ScrapingBee dedicated API docs (official, not affiliate links): <a href="https://www.scrapingbee.com/documentation/google-api/">Google API</a>, <a href="https://www.scrapingbee.com/documentation/fast-search/">Fast Search</a>, <a href="https://www.scrapingbee.com/documentation/amazon/">Amazon</a>, <a href="https://www.scrapingbee.com/documentation/walmart/">Walmart</a>, <a href="https://www.scrapingbee.com/documentation/chatgpt/">ChatGPT</a>, <a href="https://www.scrapingbee.com/documentation/gemini/">Gemini</a>, <a href="https://www.scrapingbee.com/documentation/proxy-mode/">Proxy Mode</a>, <a href="https://www.scrapingbee.com/documentation/data-extraction/">Data Extraction</a></li>
+<li>RFC 9309 (robots.txt): <a href="https://www.rfc-editor.org/rfc/rfc9309">https://www.rfc-editor.org/rfc/rfc9309</a></li>
+</ul>
+<p class="meta">This is a research-based article. We did not test Apify or ScrapingBee hands-on. Product descriptions and claims above are the vendors' own. Prices and limits were copied from the vendors' pages on December 21, 2026 and may have changed. Affiliate disclosure: Apify links marked "affiliate link" use ToolLedger's referral code, and we may earn a commission if you become a paying customer, at no extra cost to you. ScrapingBee links are plain official links.</p>
+</main>
+<footer>&copy; 2026 ToolLedger. Research-based comparisons compiled from public sources; prices change, so always confirm on the vendor's site. Our articles contain affiliate links (<a href="affiliate-disclosure.html">disclosure</a>). <a href="privacy.html">Privacy policy</a> (affiliate links and cookies).</footer></body></html>
