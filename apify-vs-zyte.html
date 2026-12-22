@@ -1,0 +1,126 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Apify vs Zyte (2026): pricing, request tiers, Scrapy Cloud and who each suits | ToolLedger</title><meta name="description" content="Research-based comparison of Apify and Zyte (Zyte API &amp; Scrapy Cloud): recurring $5/mo free plan vs $5 first-month credit, Zyte&#x27;s 5-tier per-1,000 request pricing, PAYG &amp; spending caps, Scrapy Cloud units, and who each suits. Prices read live December 22, 2026."><link rel="canonical" href="https://lmh-solutions.github.io/toolledger/apify-vs-zyte.html"><link rel="stylesheet" href="style.css"></head><body>
+<header><a href="index.html" style="font-weight:700;font-size:20px;text-decoration:none">ToolLedger</a> <span class="meta">research-based software comparisons</span><br>
+<nav><a href="index.html">Home</a><a href="about.html">About</a><a href="affiliate-disclosure.html">Affiliate disclosure</a><a href="privacy.html">Privacy</a></nav></header>
+<main><aside class="disc"><strong>Disclosure:</strong> This page contains affiliate links. If you buy through them, we earn a commission at no extra cost to you. This never changes what we write. This article is <strong>research-based</strong>: it is compiled from official pricing pages, docs and program terms (linked below). We have <strong>not</strong> tested these products hands-on unless explicitly stated. <a href="affiliate-disclosure.html">Full disclosure</a>.</aside><h1>Apify vs Zyte (2026): pricing, request tiers, Scrapy Cloud and who each suits</h1>
+<p class="meta">Research-based comparison. Apify prices come from <a href="https://apify.com/pricing">apify.com/pricing</a> and <a href="https://apify.com/pricing.md">apify.com/pricing.md</a>. Zyte prices and billing rules come from <a href="https://www.zyte.com/pricing/">zyte.com/pricing</a>, <a href="https://docs.zyte.com/zyte-api/pricing.html">docs.zyte.com/zyte-api/pricing.html</a>, and <a href="https://docs.zyte.com/scrapy-cloud/pricing.html">docs.zyte.com/scrapy-cloud/pricing.html</a>. Everything was read live on December 22, 2026 (morning, America/New_York). Not hands-on tested: we did not run either product, and we make no claims of our own about unblock rates, speed, data quality, or uptime. No ratings, no testimonials. Cost examples are our own arithmetic from the published prices, not measured bills. Prices are in USD, exclude tax/VAT, and can change; confirm on each vendor's site.</p>
+
+<p>Apify and Zyte (formerly Scrapinghub, the company behind the open-source Scrapy framework) both handle web scraping infrastructure at scale, and both now expose MCP servers for AI tools. Where they diverge is how you build and how you pay. <strong>Apify</strong> is a cloud platform and marketplace (169,060 Actors listed on its pricing page on December 22, 2026) where your monthly fee is prepaid credit spent on ready-made Store Actors or your own hosted code. <strong>Zyte</strong> splits its stack into three main offerings: <strong>Zyte API</strong> (pay-per-successful-response unblocking, headless browser, SERP, and AI extraction priced across 5 automatic website tiers), <strong>Scrapy Cloud</strong> (unit-based cloud hosting for Scrapy spiders), and <strong>Managed Data Extraction</strong> (done-for-you data delivery starting at $500/mo).</p>
+
+<p><em>Affiliate disclosure:</em> ToolLedger is an Apify affiliate. Links to Apify marked "affiliate link" use our referral link, so we may earn a commission if you sign up and pay, at no extra cost to you. Zyte links are plain official links with no affiliate code, and ToolLedger is not a Zyte affiliate. This does not change our research or wording. One more conflict to know about: LMH Solutions, which publishes ToolLedger, also publishes Actors on the Apify Store. None of them are used as examples here.</p>
+
+<p><a class="cta" href="https://apify.com?fpr=mh5sz5" rel="sponsored nofollow">See Apify (affiliate link)</a> &nbsp; <a href="https://www.zyte.com/pricing/">Zyte pricing (official site, not an affiliate link)</a></p>
+
+<h2>At a glance</h2>
+<table>
+<tr><th></th><th>Apify</th><th>Zyte (Zyte API &amp; Scrapy Cloud)</th></tr>
+<tr><td>Core model (vendors' own framing)</td><td>Cloud scraping platform + marketplace of ready-made Actors (169,060 listed Dec 22, 2026) + custom hosted Actors</td><td>Zyte API (unblocking, headless browser, CDP, SERP, AI extraction) + Scrapy Cloud (spider hosting) + Managed Data services</td></tr>
+<tr><td>Free option</td><td><strong>Recurring free plan:</strong> $0/mo with $5/mo prepaid usage, no credit card required; full Store, API, and MCP access</td><td><strong>Zyte API:</strong> one-time $5 free credit for your first billing month (no credit card required). <strong>Scrapy Cloud:</strong> Free Forever tier (1 low-resource unit, 7-day retention, 1-hr max runtime)</td></tr>
+<tr><td>Entry paid pricing</td><td><strong>Starter:</strong> $19/mo ($17/mo billed annually, 10% off) with $19/mo included usage</td><td><strong>Zyte API PAYG:</strong> no monthly commitment ($100/mo spending cap). <strong>Commitment plans:</strong> $100, $200, $350, or $500/mo (25%–52% volume discounts). <strong>Scrapy Cloud:</strong> $9/mo per unit</td></tr>
+<tr><td>Billing unit</td><td>Prepaid dollars spent on pay-per-event Store Actors or platform usage (Compute Units, proxies, storage)</td><td><strong>Zyte API:</strong> per 1,000 successful responses, priced by target-site difficulty tier (5 tiers each for HTTP and browser) + optional add-ons. <strong>Scrapy Cloud:</strong> $9/mo per Scrapy Unit (1 GB RAM, 1 concurrent crawl)</td></tr>
+<tr><td>Failed / rate-limited requests</td><td>Depends on Actor model: pay-per-event charges for defined events; pay-per-usage bills compute/proxy consumed including retries</td><td><strong>Free on Zyte API:</strong> charged only for successful responses; failed and rate-limited responses are not billed</td></tr>
+<tr><td>Overage &amp; spending caps</td><td>PAYG is <strong>off by default</strong>; services pause at included usage. Paid plans can raise the limit up to $100 (Starter), $1,000 (Scale), or $5,000 (Business)</td><td>Account suspends after $5 free credit until you set a limit. PAYG caps at $100/mo; commitment plans cap at $200–$2,500/mo, plus user-defined blocking spending limits and email alerts</td></tr>
+<tr><td>AI / agent tooling</td><td>API, MCP server, n8n/Make/Zapier and other integrations; pay-per-usage Website Content Crawler</td><td>AI Automatic Extraction ($0.27–$1.07/1K), LLM Custom Attributes (token-billed), Markdown output, Zyte Agent &amp; Zyte MCP</td></tr>
+</table>
+
+<h2>Free plan vs one-time free credit</h2>
+<p>Both vendors advertise "$5 free" with no credit card required, but the two offers behave very differently after month one:</p>
+<ul>
+<li><strong>Apify's Free plan repeats every month.</strong> You get $5/mo of prepaid usage at $0 indefinitely, with access to the Apify Store, API, and MCP server, 16 GB max RAM, and 5 concurrent runs. When the $5 runs out, services pause until the next billing cycle.</li>
+<li><strong>Zyte API's $5 credit is for your first billing month only.</strong> Per Zyte's docs, once the initial $5 credit expires, your account is suspended until you set a spending limit (either PAYG up to $100/mo or a monthly commitment plan). Switching between standard plans does not grant another $5 credit.</li>
+<li><strong>Scrapy Cloud does have a Free Forever tier,</strong> giving you 1 low-resource unit (half the resources of a paid unit), 7-day job data retention, and a 1-hour maximum job runtime, with no job scheduling or Docker support.</li>
+</ul>
+<p>If you run tiny monthly jobs (for example, pulling a few hundred records a month with a ready-made Store scraper), Apify's recurring $5/mo plan can stay $0. If you are building your own Scrapy spider and want free basic hosting without Zyte API unblocking, Scrapy Cloud's Free Forever unit covers light experiments.</p>
+
+<h2>Monthly plans &amp; pricing compared</h2>
+<h3>Apify plans (read Dec 22, 2026)</h3>
+<table>
+<tr><th>Plan</th><th>Monthly</th><th>Annual (10% off)</th><th>Included usage</th><th>Compute Unit</th><th>Max PAYG cap</th><th>Support</th></tr>
+<tr><td>Free</td><td>$0</td><td>$0</td><td>$5/mo</td><td>$0.20/CU</td><td>None (pauses)</td><td>Community</td></tr>
+<tr><td>Starter</td><td>$19</td><td>$17/mo</td><td>$19/mo</td><td>$0.20/CU</td><td>$100/mo</td><td>Chat</td></tr>
+<tr><td>Scale</td><td>$199</td><td>$179/mo</td><td>$199/mo</td><td>$0.16/CU</td><td>$1,000/mo</td><td>Priority chat</td></tr>
+<tr><td>Business</td><td>$999</td><td>$899/mo</td><td>$999/mo</td><td>$0.13/CU</td><td>$5,000/mo</td><td>Account manager</td></tr>
+</table>
+<p>On Apify, unused monthly prepaid usage expires at the end of the billing cycle. Higher plans also unlock larger Apify Store Actor discounts, more RAM (16 / 64 / 256 / 512 GB), and more concurrent runs (5 / 32 / 128 / 256). Apify's proxy table on <code>apify.com/pricing.md</code> lists residential proxies at $8 / $8 / $7.50 / $7 per GB, SERPs proxy at $2.50 / $2.50 / $2 / $1.70 per 1,000 SERPs, and Unblocker at $0.15 / $0.15 / $0.13 / $0.10 per 1,000 units (unit not defined on the pricing page).</p>
+
+<h3>Zyte API rates per 1,000 successful responses (read Dec 22, 2026)</h3>
+<p>Zyte API automatically assigns every target website and request type (HTTP or browser) to one of <strong>5 difficulty tiers</strong>, reviewed quarterly with 2 weeks' notice before changes. Easier sites sit at the bottom of each range; heavily protected sites sit at the top. Rate limit is 3,000 RPM on all Standard plans (10,000 RPM on Enterprise).</p>
+<table>
+<tr><th>Request type</th><th>Pay as you go<br>(no commitment)</th><th>$100/mo<br>commitment</th><th>$200/mo<br>commitment</th><th>$350/mo<br>commitment</th><th>$500/mo<br>commitment</th></tr>
+<tr><td>HTTP response body (per 1K)</td><td>$0.13 – $1.27</td><td>$0.10 – $0.95</td><td>$0.08 – $0.76</td><td>$0.07 – $0.65</td><td>$0.06 – $0.61</td></tr>
+<tr><td>Browser rendered (per 1K)</td><td>$1.01 – $16.08</td><td>$0.75 – $12.00</td><td>$0.60 – $9.60</td><td>$0.51 – $8.16</td><td>$0.48 – $7.68</td></tr>
+<tr><td>Headless Browser REST API w/ actions, 15s (per 1K)</td><td>$2.21 – $17.28</td><td>$1.65 – $12.90</td><td>$1.32 – $10.32</td><td>$1.12 – $8.77</td><td>$1.06 – $8.26</td></tr>
+<tr><td>Headless Browser CDP API, 15s session (per 1K)</td><td>Paid plans only</td><td>$0.75 – $12.00</td><td>$0.60 – $9.60</td><td>$0.51 – $8.16</td><td>$0.48 – $7.68</td></tr>
+<tr><td>SERP — first page / pages 2–10 (per 1K)</td><td>$0.85 / $0.61</td><td>$0.63 / $0.45</td><td>$0.51 / $0.36</td><td>$0.43 / $0.31</td><td>$0.40 / $0.29</td></tr>
+</table>
+<p><strong>Zyte API add-on features</strong> (PAYG rates from <code>docs.zyte.com/zyte-api/pricing.html</code>; commitment plans receive a 25%–52% volume discount):</p>
+<ul>
+<li><strong>Automatic AI extraction:</strong> $0.27 – $1.07 per 1,000 responses per data type (<code>serp</code> extraction is free).</li>
+<li><strong>Screenshots:</strong> $1.34 per 1,000.</li>
+<li><strong>Custom attributes (LLM extraction):</strong> $1.34 per 1M input tokens and $6.67 per 1M output tokens for default text requests; $4.02 per 1M input tokens and $20.00 per 1M output tokens when HTML/XPath/URI extraction is required.</li>
+<li><strong>Markdown:</strong> billed at the same rate as <code>pageContent</code> (no extra cost if you also request <code>pageContent</code> or use <code>fullPage</code> scope).</li>
+</ul>
+
+<h3>Scrapy Cloud &amp; Zyte Managed Data (read Dec 22, 2026)</h3>
+<ul>
+<li><strong>Scrapy Cloud:</strong> Free Forever (1 low-resource unit, 7-day retention, 1-hr max runtime) or <strong>$9/mo per Scrapy Unit</strong> (1 GB RAM, 1 concurrent crawl, 120-day retention, unlimited runtime, job scheduling, Docker). Students get 1 unit free.</li>
+<li><strong>Zyte Managed Data Extraction:</strong> Standard from <strong>$500/mo</strong> ($0 setup for AI-supported schemas like eCommerce, Articles, and SERP; M–F 24h SLA); Enterprise from <strong>$1,000/mo</strong> (setup from $100; 24/7 1h SLA).</li>
+</ul>
+
+<h2>Worked cost examples (our arithmetic from published prices)</h2>
+<p class="meta">These are arithmetic illustrations from the published rate tables on December 22, 2026, not measured bills. Real costs depend on the exact target domain's Zyte tier or the specific Apify Actor and proxy consumption.</p>
+<table>
+<tr><th>Scenario</th><th>Apify (published pricing)</th><th>Zyte API (published pricing)</th></tr>
+<tr><td><strong>10,000 plain HTTP pages</strong> on PAYG / entry tier</td><td>Pay-per-usage depends on CU + proxy consumed; or with a pay-per-event Store Actor, depends on the Actor's event rate (for example, Apify's Instagram Scraper example on <code>pricing.md</code> is $2.30/1K = $23 on Starter).</td><td><strong>$1.30 to $12.70</strong> on PAYG ($0.13–$1.27 per 1K across Tiers 1–5), plus $2.70–$10.70 if you add Automatic AI Extraction. No monthly fee required.</td></tr>
+<tr><td><strong>10,000 browser-rendered pages</strong> on PAYG / entry tier</td><td>Depends on Actor or CU + residential proxy ($8/GB on Starter) + Unblocker ($0.15/1K units). Starter covers the first $19/mo; PAYG can go up to $100/mo.</td><td><strong>$10.10 to $160.80</strong> on PAYG ($1.01–$16.08 per 1K across Tiers 1–5). On a $100/mo commitment plan, 10,000 browser pages range from <strong>$7.50 to $120.00</strong>.</td></tr>
+<tr><td><strong>10,000 Google SERP first pages</strong></td><td>Apify SERPs proxy is <strong>$25.00</strong> on Free/Starter ($2.50/1K), $20.00 on Scale ($2/1K), or $17.00 on Business ($1.70/1K), plus any Actor compute/event fees.</td><td><strong>$8.50</strong> on PAYG ($0.85/1K), or <strong>$6.30</strong> on $100/mo commitment ($0.63/1K), with <code>serp</code> automatic extraction included free.</td></tr>
+<tr><td><strong>Light recurring monthly job</strong> (~$4/mo of usage every month)</td><td><strong>$0/mo</strong> on Apify's recurring Free plan ($5/mo credit renews each cycle).</td><td>$0 in month 1 (covered by the $5 initial credit), then <strong>~$4/mo on PAYG</strong> once you set a spending limit.</td></tr>
+</table>
+
+<h2>Overage and spending-cap rules</h2>
+<ul>
+<li><strong>Apify</strong> keeps pay-as-you-go <strong>off by default</strong>. Your usage limit matches your plan's included usage ($5 / $19 / $199 / $999), and services pause when you hit it. Paid plans can raise the cap in Billing up to $100 (Starter), $1,000 (Scale), or $5,000 (Business). Extra usage is added to your next invoice, or invoiced right away once it reaches $20 on Starter or $200 on Scale and Business.</li>
+<li><strong>Zyte API</strong> gives PAYG accounts a $100/mo spending limit; higher limits ($200, $400, $700, or $2,500/mo) pair with a monthly commitment ($100–$500/mo) and carry no overage penalty rate (overage bills at your discounted commitment rate). Because commitment plans allow overage up to the plan ceiling by default, organization owners can set a <strong>blocking spending limit</strong> below the ceiling (plus email alerts) to halt API calls before unexpected spend accrues.</li>
+</ul>
+
+<h2>Who should pick which</h2>
+<h3>Pick Apify if:</h3>
+<ul>
+<li>You want a <strong>marketplace of ready-made scrapers</strong> (169,060 Actors listed Dec 22, 2026) for specific targets like Google Maps, social platforms, or directories without writing or maintaining spiders yourself.</li>
+<li>You want a <strong>recurring $0 free plan</strong> ($5/mo usage every month, no credit card) for small ongoing jobs.</li>
+<li>You want an all-in-one cloud runtime with built-in scheduling, datasets, webhooks, n8n/Make/Zapier integrations, and predictable default pause-at-limit billing.</li>
+</ul>
+
+<h3>Pick Zyte if:</h3>
+<ul>
+<li>You already write your own scrapers (especially in <strong>Python / Scrapy</strong>) and want a dedicated unblocking + AI extraction API billed strictly per successful response with <strong>zero monthly commitment</strong> on PAYG.</li>
+<li>You want transparent <strong>per-1,000 SERP pricing</strong> ($0.85/1K PAYG down to $0.40/1K at $500/mo commitment, with <code>serp</code> structured parsing included) or cheap Scrapy spider hosting at <strong>$9/mo per unit</strong>.</li>
+<li>You want <strong>CDP headless browser sessions</strong> on a commitment plan, or you'd rather hand off the entire scraping pipeline to Zyte's <strong>Managed Data</strong> team ($500+/mo).</li>
+</ul>
+
+<p><a class="cta" href="https://apify.com?fpr=mh5sz5" rel="sponsored nofollow">Try Apify's free $5/mo plan (affiliate link)</a> &nbsp; <a href="https://www.zyte.com/pricing/">See Zyte pricing (official site, not an affiliate link)</a></p>
+
+<h2>A quick note on scraping rules</h2>
+<p>Neither tool makes scraping any website automatically legal or permitted. Before collecting data, check the target site's terms of service, <code>robots.txt</code> (<a href="https://www.rfc-editor.org/rfc/rfc9309">RFC 9309</a>), copyright rules, and applicable privacy laws (such as GDPR or CCPA) if pages include personal data.</p>
+
+<h2>Related reading</h2>
+<ul>
+<li><a href="apify-pricing-explained.html">Apify pricing explained (2026): the free $5 credit, plans, compute units and Actor pricing</a></li>
+<li><a href="apify-vs-scrapingbee.html">Apify vs ScrapingBee (2026): pricing, credit costs and who each suits</a></li>
+<li><a href="apify-vs-bright-data.html">Apify vs Bright Data (2026): pricing, free tiers and who each suits</a></li>
+<li><a href="apify-vs-scraperapi.html">Apify vs ScraperAPI (2026): pricing, free plans and who each suits</a></li>
+<li><a href="apify-vs-firecrawl.html">Apify vs Firecrawl (2026): pricing, free plans and who each suits</a></li>
+<li><a href="apify-pay-per-event-pricing-explained.html">Apify pay-per-event Actors explained (2026): how pay-per-event, pay-per-result and rental pricing work, with real Store examples</a></li>
+</ul>
+
+<h2>Sources (all read live December 22, 2026)</h2>
+<ul>
+<li>Apify pricing (HTML, Store Actor count 169,060; official, affiliate link used in CTAs above): <a href="https://apify.com/pricing">https://apify.com/pricing</a></li>
+<li>Apify pricing (Markdown — plans, annual prices, CU rates, PAYG caps, proxy &amp; Unblocker table): <a href="https://apify.com/pricing.md">https://apify.com/pricing.md</a></li>
+<li>Zyte pricing (Zyte API commitment tiers, HTTP/browser/REST/CDP/SERP rates, Managed Data, Scrapy Cloud units; official, not an affiliate link): <a href="https://www.zyte.com/pricing/">https://www.zyte.com/pricing/</a></li>
+<li>Zyte API pricing documentation (initial $5 credit, 5 tiers, add-on prices, 3,000/10,000 RPM, spending limits &amp; blocking alerts; official, not an affiliate link): <a href="https://docs.zyte.com/zyte-api/pricing.html">https://docs.zyte.com/zyte-api/pricing.html</a></li>
+<li>Scrapy Cloud pricing documentation (Free Forever tier vs $9/mo units, retention, runtime, student benefit; official, not an affiliate link): <a href="https://docs.zyte.com/scrapy-cloud/pricing.html">https://docs.zyte.com/scrapy-cloud/pricing.html</a></li>
+<li>Robots Exclusion Protocol (RFC 9309): <a href="https://www.rfc-editor.org/rfc/rfc9309">https://www.rfc-editor.org/rfc/rfc9309</a></li>
+</ul>
+</main>
+<footer>&copy; 2026 ToolLedger. Research-based comparisons compiled from public sources; prices change, so always confirm on the vendor's site. Our articles contain affiliate links (<a href="affiliate-disclosure.html">disclosure</a>). <a href="privacy.html">Privacy policy</a> (affiliate links and cookies).</footer></body></html>
